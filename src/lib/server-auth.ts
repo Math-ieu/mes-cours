@@ -40,12 +40,23 @@ export const EMPTY_PROGRESS: UserProgressState = {
 /* ---------- Database / Storage Detection ---------- */
 
 function getDatabaseUrl(): string {
-  return (
+  const direct =
     process.env.DATABASE_URL?.trim() ||
     process.env.POSTGRES_URL?.trim() ||
     process.env.POSTGRES_PRISMA_URL?.trim() ||
-    ""
-  );
+    process.env.POSTGRES_URL_NON_POOLING?.trim() ||
+    "";
+  if (direct) return direct;
+
+  const host = process.env.POSTGRES_POOLER_HOST?.trim() || process.env.POSTGRES_HOST?.trim();
+  const password = process.env.POSTGRES_PASSWORD?.trim();
+  if (host && password) {
+    const user = encodeURIComponent(process.env.POSTGRES_USER?.trim() || "postgres");
+    const db = encodeURIComponent(process.env.POSTGRES_DATABASE?.trim() || "postgres");
+    const port = process.env.POSTGRES_POOLER_HOST ? "6543" : "5432";
+    return `postgresql://${user}:${encodeURIComponent(password)}@${host}:${port}/${db}`;
+  }
+  return "";
 }
 
 function isUsingPostgres(): boolean {
@@ -59,22 +70,36 @@ const globalForPg = globalThis as unknown as {
 };
 
 function getPool(): Pool {
-  const url = getDatabaseUrl();
-  if (!url) {
+  const rawUrl = getDatabaseUrl();
+  if (!rawUrl) {
     throw new StorageConfigError(
-      "Variable DATABASE_URL manquante pour la connexion PostgreSQL."
+      "Variable DATABASE_URL / POSTGRES_URL manquante pour la connexion PostgreSQL."
     );
   }
 
-  if (globalForPg.__mesCoursPgPool && globalForPg.__mesCoursPgPoolUrl === url) {
+  if (globalForPg.__mesCoursPgPool && globalForPg.__mesCoursPgPoolUrl === rawUrl) {
     return globalForPg.__mesCoursPgPool;
   }
 
-  const isLocal = /localhost|127\.0\.0\.1/i.test(url);
-  const sslDisabled = /sslmode=disable/i.test(url);
+  const isLocal = /localhost|127\.0\.0\.1/i.test(rawUrl);
+  let sslDisabled = /sslmode=disable/i.test(rawUrl);
+  let cleanedUrl = rawUrl;
+
+  try {
+    const parsed = new URL(rawUrl);
+    sslDisabled = parsed.searchParams.get("sslmode") === "disable";
+    // Strip sslmode & Prisma/Supavisor params so pg v8 does not override explicit ssl config
+    parsed.searchParams.delete("sslmode");
+    parsed.searchParams.delete("pgbouncer");
+    parsed.searchParams.delete("supa");
+    parsed.searchParams.delete("connection_limit");
+    cleanedUrl = parsed.toString();
+  } catch {
+    // Keep rawUrl if URL parsing fails
+  }
 
   const pool = new Pool({
-    connectionString: url,
+    connectionString: cleanedUrl,
     max: 5,
     idleTimeoutMillis: 20_000,
     connectionTimeoutMillis: 10_000,
@@ -82,7 +107,7 @@ function getPool(): Pool {
   });
 
   globalForPg.__mesCoursPgPool = pool;
-  globalForPg.__mesCoursPgPoolUrl = url;
+  globalForPg.__mesCoursPgPoolUrl = rawUrl;
   globalForPg.__mesCoursSchemaReady = null;
   return pool;
 }
@@ -92,7 +117,7 @@ async function ensurePgSchema(): Promise<void> {
     const pool = getPool();
     globalForPg.__mesCoursSchemaReady = (async () => {
       await pool.query(`
-        CREATE TABLE IF NOT EXISTS users (
+        CREATE TABLE IF NOT EXISTS public.mes_cours_users (
           id TEXT PRIMARY KEY,
           username TEXT UNIQUE NOT NULL,
           display_name TEXT NOT NULL,
@@ -102,8 +127,8 @@ async function ensurePgSchema(): Promise<void> {
         );
       `);
       await pool.query(`
-        CREATE TABLE IF NOT EXISTS user_progress (
-          user_id TEXT PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE,
+        CREATE TABLE IF NOT EXISTS public.mes_cours_progress (
+          user_id TEXT PRIMARY KEY REFERENCES public.mes_cours_users(id) ON DELETE CASCADE,
           state JSONB NOT NULL,
           updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
         );
@@ -258,12 +283,12 @@ export async function createUserAccount(params: {
     const pool = getPool();
     try {
       await pool.query(
-        `INSERT INTO users (id, username, display_name, password_hash, salt, created_at)
+        `INSERT INTO public.mes_cours_users (id, username, display_name, password_hash, salt, created_at)
          VALUES ($1, $2, $3, $4, $5, $6)`,
         [id, username, displayName, passwordHash, salt, createdAt]
       );
       await pool.query(
-        `INSERT INTO user_progress (user_id, state, updated_at)
+        `INSERT INTO public.mes_cours_progress (user_id, state, updated_at)
          VALUES ($1, $2::jsonb, NOW())
          ON CONFLICT (user_id) DO UPDATE SET state = EXCLUDED.state, updated_at = NOW()`,
         [id, JSON.stringify(progress)]
@@ -325,7 +350,7 @@ export async function authenticateUser(params: {
       created_at: Date | string;
     }>(
       `SELECT id, username, display_name, password_hash, salt, created_at
-       FROM users
+       FROM public.mes_cours_users
        WHERE username = $1
        LIMIT 1`,
       [username]
@@ -436,7 +461,7 @@ export async function getSessionUser(): Promise<AuthUser | null> {
       created_at: Date | string;
     }>(
       `SELECT id, username, display_name, created_at
-       FROM users
+       FROM public.mes_cours_users
        WHERE id = $1
        LIMIT 1`,
       [uid]
@@ -468,7 +493,7 @@ export async function loadUserProgress(userId: string): Promise<UserProgressStat
     await ensurePgSchema();
     const pool = getPool();
     const res = await pool.query<{ state: Partial<UserProgressState> }>(
-      `SELECT state FROM user_progress WHERE user_id = $1 LIMIT 1`,
+      `SELECT state FROM public.mes_cours_progress WHERE user_id = $1 LIMIT 1`,
       [userId]
     );
     return normalizeProgress(res.rows[0]?.state ?? null);
@@ -495,7 +520,7 @@ export async function saveUserProgress(
     await ensurePgSchema();
     const pool = getPool();
     await pool.query(
-      `INSERT INTO user_progress (user_id, state, updated_at)
+      `INSERT INTO public.mes_cours_progress (user_id, state, updated_at)
        VALUES ($1, $2::jsonb, NOW())
        ON CONFLICT (user_id) DO UPDATE SET state = EXCLUDED.state, updated_at = NOW()`,
       [userId, JSON.stringify(normalized)]
