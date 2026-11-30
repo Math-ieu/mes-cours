@@ -1,0 +1,12 @@
+{
+  "name": "Manuel Unifié — Plateforme de Cours",
+  "direction": "Almanac Editorial Field Manual",
+  "modes": ["light", "dark"],
+  "defaultMode": "light",
+  "fonts": {
+    "display": "Hanken Grotesk",
+    "body": "Newsreader",
+    "mono": "IBM Plex Mono"
+  },
+  "tokensFile": "src/styles/tokens.css"
+}

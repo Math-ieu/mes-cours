@@ -1,0 +1,2070 @@
+[
+  {
+    "slug": "ai-engineer",
+    "sourceFile": "Cours_AI_Engineer.html",
+    "title": "Devenir AI Engineer — Cours interactif",
+    "shortTitle": "AI Engineer",
+    "category": "Intelligence Artificielle",
+    "summary": "Du socle mathématique et ML classique aux architectures Deep Learning, LLM, RAG, agents et MLOps en production.",
+    "accentHue": 235,
+    "totalLessons": 21,
+    "totalQuizQuestions": 300,
+    "totalChecklistItems": 36,
+    "tools": [],
+    "lessonOrder": [
+      "intro",
+      "roadmap",
+      "m1",
+      "m2",
+      "m3",
+      "ml-algos",
+      "m4",
+      "dl-archs",
+      "cv",
+      "m5",
+      "m6",
+      "m7",
+      "m8",
+      "serving",
+      "m9",
+      "m10",
+      "lab-aws",
+      "projets",
+      "checklist",
+      "plan",
+      "ressources"
+    ],
+    "parts": [
+      {
+        "title": "Bienvenue",
+        "lessons": [
+          {
+            "id": "intro",
+            "title": "Le métier d'AI Engineer",
+            "meta": "Lecture",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Le parcours",
+        "lessons": [
+          {
+            "id": "roadmap",
+            "title": "La roadmap en une image",
+            "meta": "Vue d'ensemble",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Partie 1 · Fondations",
+        "lessons": [
+          {
+            "id": "m1",
+            "title": "Fondations",
+            "meta": "Module 01",
+            "quizCount": 20
+          },
+          {
+            "id": "m2",
+            "title": "Python & données",
+            "meta": "Module 02",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 2 · Machine Learning",
+        "lessons": [
+          {
+            "id": "m3",
+            "title": "Machine Learning — le cadre",
+            "meta": "Module 03",
+            "quizCount": 20
+          },
+          {
+            "id": "ml-algos",
+            "title": "Les algorithmes de ML",
+            "meta": "Module 04",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 3 · Deep Learning & vision",
+        "lessons": [
+          {
+            "id": "m4",
+            "title": "Deep Learning — les bases",
+            "meta": "Module 05",
+            "quizCount": 20
+          },
+          {
+            "id": "dl-archs",
+            "title": "Architectures de réseaux",
+            "meta": "Module 06",
+            "quizCount": 20
+          },
+          {
+            "id": "cv",
+            "title": "Computer Vision",
+            "meta": "Module 07",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 4 · LLMs & applications",
+        "lessons": [
+          {
+            "id": "m5",
+            "title": "Transformers & LLMs",
+            "meta": "Module 08",
+            "quizCount": 20
+          },
+          {
+            "id": "m6",
+            "title": "AI Engineering appliqué",
+            "meta": "Module 09",
+            "quizCount": 20
+          },
+          {
+            "id": "m7",
+            "title": "Évaluation",
+            "meta": "Module 10",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 5 · Production",
+        "lessons": [
+          {
+            "id": "m8",
+            "title": "MLOps & déploiement",
+            "meta": "Module 11",
+            "quizCount": 20
+          },
+          {
+            "id": "serving",
+            "title": "Servir un modèle en prod",
+            "meta": "Module 12",
+            "quizCount": 20
+          },
+          {
+            "id": "m9",
+            "title": "Software craft",
+            "meta": "Module 13",
+            "quizCount": 20
+          },
+          {
+            "id": "m10",
+            "title": "Cloud & infrastructure",
+            "meta": "Module 14",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Atelier Pratique AWS",
+        "lessons": [
+          {
+            "id": "lab-aws",
+            "title": "Lab LLMOps & RAG AWS",
+            "meta": "Projet Repo",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Aller plus loin",
+        "lessons": [
+          {
+            "id": "projets",
+            "title": "Projets de portfolio",
+            "meta": "Pratique",
+            "quizCount": 0
+          },
+          {
+            "id": "checklist",
+            "title": "Checklist de compétences",
+            "meta": "Bilan",
+            "quizCount": 0
+          },
+          {
+            "id": "plan",
+            "title": "Plan d'étude",
+            "meta": "Planning",
+            "quizCount": 0
+          },
+          {
+            "id": "ressources",
+            "title": "Ressources & veille",
+            "meta": "Lecture",
+            "quizCount": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "appsec-devsecops",
+    "sourceFile": "Cours_AppSec_DevSecOps.html",
+    "title": "Devenir AppSec & DevSecOps Architect — Manuel de Terrain Sécurité Applicative & Cloud-Native",
+    "shortTitle": "AppSec & DevSecOps",
+    "category": "Sécurité & GRC",
+    "summary": "Threat modeling, cryptographie appliquée, IAM moderne, remédiation OWASP Web/API/LLM, Supply Chain SLSA et runtime eBPF.",
+    "accentHue": 228,
+    "totalLessons": 27,
+    "totalQuizQuestions": 420,
+    "totalChecklistItems": 16,
+    "tools": [
+      "appsec-shift-left-roi",
+      "appsec-vuln-triage"
+    ],
+    "lessonOrder": [
+      "intro",
+      "roadmap",
+      "m1",
+      "m2",
+      "m3",
+      "m4",
+      "m5",
+      "m6",
+      "m7",
+      "m8",
+      "m9",
+      "m10",
+      "m11",
+      "m12",
+      "m13",
+      "m14",
+      "m15",
+      "m16",
+      "m17",
+      "m18",
+      "m19",
+      "m20",
+      "lab-production",
+      "projets",
+      "checklist",
+      "plan",
+      "ressources"
+    ],
+    "parts": [
+      {
+        "title": "Bienvenue",
+        "lessons": [
+          {
+            "id": "intro",
+            "title": "Le métier d'Ingénieur AppSec & DevSecOps",
+            "meta": "Lecture",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Le parcours",
+        "lessons": [
+          {
+            "id": "roadmap",
+            "title": "La roadmap en une image",
+            "meta": "Vue d'ensemble",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Partie 1 · Fondations, Crypto & IAM",
+        "lessons": [
+          {
+            "id": "m1",
+            "title": "Threat Modeling, SSDLC & Zero-Trust",
+            "meta": "Module 01",
+            "quizCount": 20
+          },
+          {
+            "id": "m2",
+            "title": "Cryptographie, TLS 1.3, mTLS & KMS",
+            "meta": "Module 02",
+            "quizCount": 20
+          },
+          {
+            "id": "m3",
+            "title": "OAuth 2.1, OIDC, Passkeys & ReBAC",
+            "meta": "Module 03",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 2 · Sécurité Applicative, API & IA",
+        "lessons": [
+          {
+            "id": "m4",
+            "title": "Injections (SQLi, SSTI) & Désérialisation",
+            "meta": "Module 04",
+            "quizCount": 20
+          },
+          {
+            "id": "m5",
+            "title": "XSS, CSRF, CSP Strict-Dynamic & CORS",
+            "meta": "Module 05",
+            "quizCount": 20
+          },
+          {
+            "id": "m6",
+            "title": "SSRF, BOLA/IDOR & Race Conditions",
+            "meta": "Module 06",
+            "quizCount": 20
+          },
+          {
+            "id": "m7",
+            "title": "Sécurité API (GraphQL/gRPC) & IA/LLM",
+            "meta": "Module 07",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 3 · Pipeline DevSecOps & Supply Chain",
+        "lessons": [
+          {
+            "id": "m8",
+            "title": "SAST (Semgrep/CodeQL) & Secrets",
+            "meta": "Module 08",
+            "quizCount": 20
+          },
+          {
+            "id": "m9",
+            "title": "SCA, SBOM, SLSA & Sigstore Cosign",
+            "meta": "Module 09",
+            "quizCount": 20
+          },
+          {
+            "id": "m10",
+            "title": "DAST (ZAP, Nuclei) & Fuzzing Continu",
+            "meta": "Module 10",
+            "quizCount": 20
+          },
+          {
+            "id": "m11",
+            "title": "HashiCorp Vault, OIDC & External Secrets",
+            "meta": "Module 11",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 4 · Conteneurs, K8s & Runtime eBPF",
+        "lessons": [
+          {
+            "id": "m12",
+            "title": "Sécurité Conteneurs, Distroless & Kernel",
+            "meta": "Module 12",
+            "quizCount": 20
+          },
+          {
+            "id": "m13",
+            "title": "Sécurité Kubernetes, Cilium & Kyverno",
+            "meta": "Module 13",
+            "quizCount": 20
+          },
+          {
+            "id": "m14",
+            "title": "Runtime eBPF (Falco), CVSS v4 & DFIR",
+            "meta": "Module 14",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 5 · Bas Niveau, Mobile, Cloud & GRC",
+        "lessons": [
+          {
+            "id": "m15",
+            "title": "Sécurité Mémoire, ASan, CFI & Rust",
+            "meta": "Module 15",
+            "quizCount": 20
+          },
+          {
+            "id": "m16",
+            "title": "Sécurité Mobile (MASVS), Pinning & Frida",
+            "meta": "Module 16",
+            "quizCount": 20
+          },
+          {
+            "id": "m17",
+            "title": "Sécurité IaC (Checkov/OPA) & Cloud CNAPP",
+            "meta": "Module 17",
+            "quizCount": 20
+          },
+          {
+            "id": "m18",
+            "title": "Sécurisation CI/CD & Runners Éphémères",
+            "meta": "Module 18",
+            "quizCount": 20
+          },
+          {
+            "id": "m19",
+            "title": "Pentest Avancé, Smuggling & Chaos Sec",
+            "meta": "Module 19",
+            "quizCount": 20
+          },
+          {
+            "id": "m20",
+            "title": "Compliance as Code (NIS2/DORA) & RGPD",
+            "meta": "Module 20",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Atelier Pratique Production",
+        "lessons": [
+          {
+            "id": "lab-production",
+            "title": "Lab Plateforme Bancaire Zero-Trust",
+            "meta": "Module 21 · Lab",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Aller plus loin",
+        "lessons": [
+          {
+            "id": "projets",
+            "title": "Projets de portfolio",
+            "meta": "Pratique",
+            "quizCount": 0
+          },
+          {
+            "id": "checklist",
+            "title": "Checklist & Runbooks IR",
+            "meta": "Bilan",
+            "quizCount": 0
+          },
+          {
+            "id": "plan",
+            "title": "Plan d'étude & Certifs",
+            "meta": "Planning",
+            "quizCount": 0
+          },
+          {
+            "id": "ressources",
+            "title": "Calculateurs & Cheat Sheet",
+            "meta": "Outils",
+            "quizCount": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "csharp-dotnet",
+    "sourceFile": "Cours_CSharp_DotNet.html",
+    "title": "Devenir .NET Software Architect & Backend Engineer — Cours & Manuel de Terrain C# & ASP.NET Core",
+    "shortTitle": "C# & .NET",
+    "category": "Développement & Algo",
+    "summary": "Fondations C# et CLR, ASP.NET Core Web, architecture Clean/DDD, performances mémoire, observabilité et cloud natif.",
+    "accentHue": 265,
+    "totalLessons": 21,
+    "totalQuizQuestions": 300,
+    "totalChecklistItems": 17,
+    "tools": [],
+    "lessonOrder": [
+      "intro",
+      "roadmap",
+      "m1",
+      "m2",
+      "m3",
+      "m4",
+      "m5",
+      "m6",
+      "m7",
+      "m8",
+      "m9",
+      "m10",
+      "m11",
+      "m12",
+      "m13",
+      "m14",
+      "lab-production",
+      "projets",
+      "checklist",
+      "plan",
+      "ressources"
+    ],
+    "parts": [
+      {
+        "title": "Bienvenue",
+        "lessons": [
+          {
+            "id": "intro",
+            "title": "Le métier d'Ingénieur .NET",
+            "meta": "Lecture",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Le parcours",
+        "lessons": [
+          {
+            "id": "roadmap",
+            "title": "La roadmap en une image",
+            "meta": "Vue d'ensemble",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Partie 1 · Fondations C# & CLR",
+        "lessons": [
+          {
+            "id": "m1",
+            "title": "Fondations & Types CLR",
+            "meta": "Module 01",
+            "quizCount": 20
+          },
+          {
+            "id": "m2",
+            "title": "POO, Interfaces & SOLID",
+            "meta": "Module 02",
+            "quizCount": 20
+          },
+          {
+            "id": "m3",
+            "title": "Mémoire, GC & Span<T>",
+            "meta": "Module 03",
+            "quizCount": 20
+          },
+          {
+            "id": "m4",
+            "title": "LINQ & Programmation Fonct.",
+            "meta": "Module 04",
+            "quizCount": 20
+          },
+          {
+            "id": "m5",
+            "title": "Concurrence & async/await",
+            "meta": "Module 05",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 2 · ASP.NET Core Web",
+        "lessons": [
+          {
+            "id": "m6",
+            "title": "Kestrel, Pipeline & DI",
+            "meta": "Module 06",
+            "quizCount": 20
+          },
+          {
+            "id": "m7",
+            "title": "Minimal APIs & REST",
+            "meta": "Module 07",
+            "quizCount": 20
+          },
+          {
+            "id": "m8",
+            "title": "EF Core 8/9 & Dapper",
+            "meta": "Module 08",
+            "quizCount": 20
+          },
+          {
+            "id": "m9",
+            "title": "Sécurité, JWT & Authz",
+            "meta": "Module 09",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 3 · Architecture Entreprise",
+        "lessons": [
+          {
+            "id": "m10",
+            "title": "Clean Arch, DDD & CQRS",
+            "meta": "Module 10",
+            "quizCount": 20
+          },
+          {
+            "id": "m11",
+            "title": "Systèmes Distribués & Bus",
+            "meta": "Module 11",
+            "quizCount": 20
+          },
+          {
+            "id": "m12",
+            "title": "Tests & Testcontainers",
+            "meta": "Module 12",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 4 · Production & Cloud",
+        "lessons": [
+          {
+            "id": "m13",
+            "title": "Polly, OpenTelemetry & Aspire",
+            "meta": "Module 13",
+            "quizCount": 20
+          },
+          {
+            "id": "m14",
+            "title": "Blazor, MAUI & BFF",
+            "meta": "Module 14",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Atelier Pratique Production",
+        "lessons": [
+          {
+            "id": "lab-production",
+            "title": "Lab E-Commerce & Paiement",
+            "meta": "Projet Repo",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Aller plus loin",
+        "lessons": [
+          {
+            "id": "projets",
+            "title": "Projets de portfolio",
+            "meta": "Pratique",
+            "quizCount": 0
+          },
+          {
+            "id": "checklist",
+            "title": "Checklist de Production",
+            "meta": "Bilan",
+            "quizCount": 0
+          },
+          {
+            "id": "plan",
+            "title": "Plan d'étude & Certif",
+            "meta": "Planning",
+            "quizCount": 0
+          },
+          {
+            "id": "ressources",
+            "title": "Ressources & Cheat Sheet",
+            "meta": "Lecture",
+            "quizCount": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ethical-hacking",
+    "sourceFile": "Cours_Ethical_Hacking_Pentest.html",
+    "title": "Devenir Ethical Hacker & Pentester — Manuel de Terrain Assaut Numérique & Red Team",
+    "shortTitle": "Ethical Hacking",
+    "category": "Sécurité & GRC",
+    "summary": "Cadre légal, reconnaissance OSINT, pentest Web/API, exploitation réseau, Active Directory, pivoting et Red Team.",
+    "accentHue": 16,
+    "totalLessons": 27,
+    "totalQuizQuestions": 420,
+    "totalChecklistItems": 41,
+    "tools": [
+      "pentest-cvss-v31",
+      "pentest-hashcat-gpu"
+    ],
+    "lessonOrder": [
+      "intro",
+      "roadmap",
+      "m01",
+      "m02",
+      "m03",
+      "m04",
+      "m05",
+      "m06",
+      "m07",
+      "m08",
+      "m09",
+      "m10",
+      "m11",
+      "m12",
+      "m13",
+      "m14",
+      "m15",
+      "m16",
+      "m17",
+      "m18",
+      "m19",
+      "m20",
+      "lab-production",
+      "projets",
+      "checklist",
+      "plan",
+      "ressources"
+    ],
+    "parts": [
+      {
+        "title": "Bienvenue",
+        "lessons": [
+          {
+            "id": "intro",
+            "title": "Le métier d'Ethical Hacker & Pentester",
+            "meta": "Lecture",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Le parcours",
+        "lessons": [
+          {
+            "id": "roadmap",
+            "title": "La roadmap offensive en une image",
+            "meta": "Vue d'ensemble",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Partie 1 · Méthodologie & Reconnaissance",
+        "lessons": [
+          {
+            "id": "m01",
+            "title": "Cadre Légal, RoE & Méthodologies (PTES)",
+            "meta": "Module 01",
+            "quizCount": 20
+          },
+          {
+            "id": "m02",
+            "title": "Reconnaissance Passive & OSINT Avancé",
+            "meta": "Module 02",
+            "quizCount": 20
+          },
+          {
+            "id": "m03",
+            "title": "Scanning Réseau & Bypass IDS/IPS (Nmap)",
+            "meta": "Module 03",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 2 · Pentest Web & APIs",
+        "lessons": [
+          {
+            "id": "m04",
+            "title": "Burp Suite Pro, Caido & Proxying",
+            "meta": "Module 04",
+            "quizCount": 20
+          },
+          {
+            "id": "m05",
+            "title": "Exploitation Web (SQLi OOB, XSS, SSRF)",
+            "meta": "Module 05",
+            "quizCount": 20
+          },
+          {
+            "id": "m06",
+            "title": "Pentest d'APIs (REST/GraphQL) & JWT",
+            "meta": "Module 06",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 3 · Réseau, Services & Exploitation",
+        "lessons": [
+          {
+            "id": "m07",
+            "title": "Attaques L2/L3, MITM & Responder",
+            "meta": "Module 07",
+            "quizCount": 20
+          },
+          {
+            "id": "m08",
+            "title": "Exploitation des Services (SMB, SSH, RDP)",
+            "meta": "Module 08",
+            "quizCount": 20
+          },
+          {
+            "id": "m09",
+            "title": "Metasploit, MSFvenom & Shellcoding",
+            "meta": "Module 09",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 4 · Active Directory & Windows Enterprise",
+        "lessons": [
+          {
+            "id": "m10",
+            "title": "Énumération AD (BloodHound, NetExec)",
+            "meta": "Module 10",
+            "quizCount": 20
+          },
+          {
+            "id": "m11",
+            "title": "Attaques Kerberos (Roasting, PtH, PtT)",
+            "meta": "Module 11",
+            "quizCount": 20
+          },
+          {
+            "id": "m12",
+            "title": "Attaques Avancées AD (AD CS, DCSync, Golden)",
+            "meta": "Module 12",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 5 · Privesc, Pivoting & Mouvement Latéral",
+        "lessons": [
+          {
+            "id": "m13",
+            "title": "Élévation de Privilèges Linux",
+            "meta": "Module 13",
+            "quizCount": 20
+          },
+          {
+            "id": "m14",
+            "title": "Élévation de Privilèges Windows",
+            "meta": "Module 14",
+            "quizCount": 20
+          },
+          {
+            "id": "m15",
+            "title": "Pivoting Réseau (Ligolo-ng, Chisel, SOCKS)",
+            "meta": "Module 15",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 6 · Red Team, Evasion, Cloud & Reporting",
+        "lessons": [
+          {
+            "id": "m16",
+            "title": "Bypass AV & EDR (AMSI, Syscalls, Unhooking)",
+            "meta": "Module 16",
+            "quizCount": 20
+          },
+          {
+            "id": "m17",
+            "title": "Command & Control (Sliver, Havoc, Mythic)",
+            "meta": "Module 17",
+            "quizCount": 20
+          },
+          {
+            "id": "m18",
+            "title": "Pentest Cloud (AWS, Azure, Entra ID)",
+            "meta": "Module 18",
+            "quizCount": 20
+          },
+          {
+            "id": "m19",
+            "title": "Pentest Wi-Fi & Ingénierie Sociale",
+            "meta": "Module 19",
+            "quizCount": 20
+          },
+          {
+            "id": "m20",
+            "title": "Rapport de Pentest & Scoring CVSS v4",
+            "meta": "Module 20",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Atelier Pratique Assaut",
+        "lessons": [
+          {
+            "id": "lab-production",
+            "title": "Lab Assaut Réseau & Active Directory",
+            "meta": "Module 21 · Lab",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Aller plus loin",
+        "lessons": [
+          {
+            "id": "projets",
+            "title": "Projets de Portfolio Pentester",
+            "meta": "Pratique",
+            "quizCount": 0
+          },
+          {
+            "id": "checklist",
+            "title": "Checklist RoE & Runbooks",
+            "meta": "Bilan",
+            "quizCount": 0
+          },
+          {
+            "id": "plan",
+            "title": "Plan d'étude & Certifs (OSCP)",
+            "meta": "Planning",
+            "quizCount": 0
+          },
+          {
+            "id": "ressources",
+            "title": "Calculateurs & Cheat Sheet CLI",
+            "meta": "Outils",
+            "quizCount": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "grc-iso-ebios",
+    "sourceFile": "Cours_GRC_ISO2700x_EBIOS.html",
+    "title": "Devenir CISO & Lead GRC Architect — Manuel de Terrain GRC, Famille ISO/IEC 2700x & EBIOS Risk Manager",
+    "shortTitle": "GRC, ISO 2700x et EBIOS",
+    "category": "Sécurité & GRC",
+    "summary": "Gouvernance GRC, famille ISO/IEC 2700x, pilotage de SMSI 27001:2022, 93 mesures 27002, EBIOS RM, NIS2/DORA et GRC as Code.",
+    "accentHue": 248,
+    "totalLessons": 27,
+    "totalQuizQuestions": 420,
+    "totalChecklistItems": 24,
+    "tools": [
+      "grc-ebios-rm",
+      "grc-iso27006-audit"
+    ],
+    "lessonOrder": [
+      "intro",
+      "roadmap",
+      "m01",
+      "m02",
+      "m03",
+      "m04",
+      "m05",
+      "m06",
+      "m07",
+      "m08",
+      "m09",
+      "m10",
+      "m11",
+      "m12",
+      "m13",
+      "m14",
+      "m15",
+      "m16",
+      "m17",
+      "m18",
+      "m19",
+      "m20",
+      "lab-production",
+      "projets",
+      "checklist",
+      "plan",
+      "ressources"
+    ],
+    "parts": [
+      {
+        "title": "Bienvenue",
+        "lessons": [
+          {
+            "id": "intro",
+            "title": "Le métier de RSSI, Auditeur ISO & Risk Manager",
+            "meta": "Lecture",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Le parcours",
+        "lessons": [
+          {
+            "id": "roadmap",
+            "title": "La roadmap en une image",
+            "meta": "Vue d'ensemble",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Partie 1 · Fondations GRC & Famille ISO 2700x",
+        "lessons": [
+          {
+            "id": "m01",
+            "title": "Fondamentaux GRC, 3 Lignes & Rôle RSSI",
+            "meta": "Module 01",
+            "quizCount": 20
+          },
+          {
+            "id": "m02",
+            "title": "Architecture de la Famille ISO 2700x (27000–27008)",
+            "meta": "Module 02",
+            "quizCount": 20
+          },
+          {
+            "id": "m03",
+            "title": "Normes Sectorielles (27017, 27018, 27035, 27701)",
+            "meta": "Module 03",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 2 · Piloter un SMSI ISO/IEC 27001:2022",
+        "lessons": [
+          {
+            "id": "m04",
+            "title": "Contexte, Parties Intéressées & Leadership (Cl. 4–5)",
+            "meta": "Module 04",
+            "quizCount": 20
+          },
+          {
+            "id": "m05",
+            "title": "Planification, Changement & Opérations (Cl. 6–8)",
+            "meta": "Module 05",
+            "quizCount": 20
+          },
+          {
+            "id": "m06",
+            "title": "SoA (DdA), Audits, Revue & Amélioration (Cl. 9–10)",
+            "meta": "Module 06",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 3 · Les 93 Mesures d'ISO/IEC 27002:2022",
+        "lessons": [
+          {
+            "id": "m07",
+            "title": "5 Attributs & Mesures Organisationnelles (A.5.1–18)",
+            "meta": "Module 07",
+            "quizCount": 20
+          },
+          {
+            "id": "m08",
+            "title": "Cloud A.5.23, Incidents & Continuité (A.5.19–37)",
+            "meta": "Module 08",
+            "quizCount": 20
+          },
+          {
+            "id": "m09",
+            "title": "Mesures Personnes (A.6) & Physiques (A.7)",
+            "meta": "Module 09",
+            "quizCount": 20
+          },
+          {
+            "id": "m10",
+            "title": "Technologiques : IAM, DLP, SIEM & Crypto (A.8.1–24)",
+            "meta": "Module 10",
+            "quizCount": 20
+          },
+          {
+            "id": "m11",
+            "title": "SSDLC, Codage Sécurisé A.8.28 & Tests (A.8.25–34)",
+            "meta": "Module 11",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 4 · Risques ISO 27005 & EBIOS Risk Manager",
+        "lessons": [
+          {
+            "id": "m12",
+            "title": "Gestion des Risques ISO 27005:2022 & FAIR",
+            "meta": "Module 12",
+            "quizCount": 20
+          },
+          {
+            "id": "m13",
+            "title": "EBIOS RM · Philosophie & Atelier 1 (Cadrage/Socle)",
+            "meta": "Module 13",
+            "quizCount": 20
+          },
+          {
+            "id": "m14",
+            "title": "EBIOS RM · Atelier 2 (SR) & Atelier 3 (Écosystème)",
+            "meta": "Module 14",
+            "quizCount": 20
+          },
+          {
+            "id": "m15",
+            "title": "EBIOS RM · Atelier 4 (Opérationnel) & Atelier 5",
+            "meta": "Module 15",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 5 · Réglementation, Audit & GRC as Code",
+        "lessons": [
+          {
+            "id": "m16",
+            "title": "NIS2, DORA, RGPD (AIPD), CRA, HDS & SecNumCloud",
+            "meta": "Module 16",
+            "quizCount": 20
+          },
+          {
+            "id": "m17",
+            "title": "TPRM, Supply Chain, Contrats PAS & Rapports SOC 2",
+            "meta": "Module 17",
+            "quizCount": 20
+          },
+          {
+            "id": "m18",
+            "title": "Continuité ISO 22301 (BIA/RTO) & Crise Cyber",
+            "meta": "Module 18",
+            "quizCount": 20
+          },
+          {
+            "id": "m19",
+            "title": "Audit de Certification ISO 27001 (Stage 1 & 2)",
+            "meta": "Module 19",
+            "quizCount": 20
+          },
+          {
+            "id": "m20",
+            "title": "GRC as Code (OSCAL, CISO Assistant) & ISO 27004",
+            "meta": "Module 20",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Atelier Pratique Production",
+        "lessons": [
+          {
+            "id": "lab-production",
+            "title": "Lab SMSI & EBIOS RM \"FinHealth Cloud\"",
+            "meta": "Module 21 · Lab",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Aller plus loin",
+        "lessons": [
+          {
+            "id": "projets",
+            "title": "Projets de portfolio GRC",
+            "meta": "Pratique",
+            "quizCount": 0
+          },
+          {
+            "id": "checklist",
+            "title": "Checklists Audit & Runbooks Crise",
+            "meta": "Bilan",
+            "quizCount": 0
+          },
+          {
+            "id": "plan",
+            "title": "Plan d'étude & Certifications",
+            "meta": "Planning",
+            "quizCount": 0
+          },
+          {
+            "id": "ressources",
+            "title": "Calculateurs EBIOS/ISO & Matrices",
+            "meta": "Outils",
+            "quizCount": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "kubernetes",
+    "sourceFile": "Cours_Kubernetes.html",
+    "title": "Maîtriser Kubernetes de Zéro à la Production — Architecture, Administration CKA/CKAD/CKS, GitOps & Day-2 Ops",
+    "shortTitle": "Kubernetes",
+    "category": "Cloud & DevOps",
+    "summary": "Control plane, réseau CNI/Gateway API, stockage CSI, sécurité CKS, autoscaling HPA/KEDA, GitOps ArgoCD et Day-2 Ops.",
+    "accentHue": 215,
+    "totalLessons": 27,
+    "totalQuizQuestions": 420,
+    "totalChecklistItems": 48,
+    "tools": [
+      "k8s-cheatsheet",
+      "k8s-cluster-sizing",
+      "k8s-hpa-simulator"
+    ],
+    "lessonOrder": [
+      "intro",
+      "roadmap",
+      "m01",
+      "m02",
+      "m03",
+      "m04",
+      "m05",
+      "m06",
+      "m07",
+      "m08",
+      "m09",
+      "m10",
+      "m11",
+      "m12",
+      "m13",
+      "m14",
+      "m15",
+      "m16",
+      "m17",
+      "m18",
+      "m19",
+      "m20",
+      "lab-production",
+      "projets",
+      "checklist",
+      "plan",
+      "ressources"
+    ],
+    "parts": [
+      {
+        "title": "Bienvenue",
+        "lessons": [
+          {
+            "id": "intro",
+            "title": "L'OS du Cloud Distribué",
+            "meta": "Introduction",
+            "quizCount": 0
+          },
+          {
+            "id": "roadmap",
+            "title": "Roadmap Architecte & CKA/CKS",
+            "meta": "Parcours en 7 Paliers",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Partie 1 : Architecture & Primitives",
+        "lessons": [
+          {
+            "id": "m01",
+            "title": "Architecture Interne du Control Plane & Worker Nodes",
+            "meta": "Module 01",
+            "quizCount": 20
+          },
+          {
+            "id": "m02",
+            "title": "Le Pod, Conteneurs & Cycle de Vie (Probes, PLEG)",
+            "meta": "Module 02",
+            "quizCount": 20
+          },
+          {
+            "id": "m03",
+            "title": "Workload Controllers : Deployments & Rollouts",
+            "meta": "Module 03",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 2 : Réseau & Exposition",
+        "lessons": [
+          {
+            "id": "m04",
+            "title": "Réseau CNI, Services & Kube-Proxy (iptables, IPVS, eBPF)",
+            "meta": "Module 04",
+            "quizCount": 20
+          },
+          {
+            "id": "m05",
+            "title": "Ingress Controllers & Kubernetes Gateway API v1",
+            "meta": "Module 05",
+            "quizCount": 20
+          },
+          {
+            "id": "m06",
+            "title": "Résolution CoreDNS & Politiques Réseau Zéro-Trust",
+            "meta": "Module 06",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 3 : Stockage & Données",
+        "lessons": [
+          {
+            "id": "m07",
+            "title": "Gestion des Configurations : ConfigMaps & Secrets",
+            "meta": "Module 07",
+            "quizCount": 20
+          },
+          {
+            "id": "m08",
+            "title": "Stockage Persistant CSI, PV, PVC & StorageClasses",
+            "meta": "Module 08",
+            "quizCount": 20
+          },
+          {
+            "id": "m09",
+            "title": "Workloads Spécialisés : StatefulSets, DaemonSets, Jobs",
+            "meta": "Module 09",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 4 : Sécurité CKS & Gouvernance",
+        "lessons": [
+          {
+            "id": "m10",
+            "title": "Authentification, RBAC & ServiceAccounts",
+            "meta": "Module 10",
+            "quizCount": 20
+          },
+          {
+            "id": "m11",
+            "title": "Admission Controllers, PSS & Moteurs Kyverno/OPA",
+            "meta": "Module 11",
+            "quizCount": 20
+          },
+          {
+            "id": "m12",
+            "title": "Durcissement CKS, Runtimes Sécurisés & Audit Logs",
+            "meta": "Module 12",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 5 : Ordonnancement & Scalabilité",
+        "lessons": [
+          {
+            "id": "m13",
+            "title": "Ordonnancement Avancé : Taints, Tolerations, Affinité",
+            "meta": "Module 13",
+            "quizCount": 20
+          },
+          {
+            "id": "m14",
+            "title": "Gestion des Ressources, Classes QoS & Éviction",
+            "meta": "Module 14",
+            "quizCount": 20
+          },
+          {
+            "id": "m15",
+            "title": "Autoscaling Moderne : HPA v2, VPA & KEDA Event-Driven",
+            "meta": "Module 15",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 6 : Observabilité & GitOps",
+        "lessons": [
+          {
+            "id": "m16",
+            "title": "Observabilité : Prometheus Operator, Grafana & Logs",
+            "meta": "Module 16",
+            "quizCount": 20
+          },
+          {
+            "id": "m17",
+            "title": "Gestionnaire Helm 3 & Modélisation Kustomize",
+            "meta": "Module 17",
+            "quizCount": 20
+          },
+          {
+            "id": "m18",
+            "title": "GitOps & Déploiement Continu avec ArgoCD & Flux",
+            "meta": "Module 18",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 7 : Mesh, Day-2 & Grand Lab",
+        "lessons": [
+          {
+            "id": "m19",
+            "title": "Service Mesh : Istio, Linkerd, mTLS & Trafic L7",
+            "meta": "Module 19",
+            "quizCount": 20
+          },
+          {
+            "id": "m20",
+            "title": "Day-2 Operations, Kubeadm Upgrades & Dépannage",
+            "meta": "Module 20",
+            "quizCount": 20
+          },
+          {
+            "id": "lab-production",
+            "title": "Grand Lab : Microservices Résilients de Bout en Bout",
+            "meta": "Module 21",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Transverse & Références",
+        "lessons": [
+          {
+            "id": "projets",
+            "title": "Projets Portfolio & Architectures Réelles",
+            "meta": "4 Réalisations Clés",
+            "quizCount": 0
+          },
+          {
+            "id": "checklist",
+            "title": "Checklists Opérationnelles Day-2 Ops",
+            "meta": "Grilles Interactives",
+            "quizCount": 0
+          },
+          {
+            "id": "plan",
+            "title": "Plan d'Étude 8 Semaines & Certifs (CKA/CKAD/CKS)",
+            "meta": "Stratégie de Carrière",
+            "quizCount": 0
+          },
+          {
+            "id": "ressources",
+            "title": "Calculateurs (Cluster & HPA) & Cheat Sheet CLI",
+            "meta": "Boîte à Outils",
+            "quizCount": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "solfege-musique",
+    "sourceFile": "Cours_Solfege_Musique.html",
+    "title": "Grand Traité de Solfège, Théorie Musicale & Harmonie — Des Bases Fondamentales à l'Expertise",
+    "shortTitle": "Solfège & Harmonie",
+    "category": "Arts & Musique",
+    "summary": "Acoustique, lecture de partitions, polyrythmie, intervalles, gammes, harmonie tonale SATB, chromatisme et ear training.",
+    "accentHue": 35,
+    "totalLessons": 25,
+    "totalQuizQuestions": 10,
+    "totalChecklistItems": 0,
+    "tools": [],
+    "lessonOrder": [
+      "m00",
+      "m01",
+      "m02",
+      "m03",
+      "m04",
+      "m05",
+      "m06",
+      "m07",
+      "m08",
+      "m09",
+      "m10",
+      "m11",
+      "m12",
+      "m13",
+      "m14",
+      "m15",
+      "m16",
+      "m17",
+      "m18",
+      "m19",
+      "m20",
+      "m21",
+      "m22",
+      "m23",
+      "m24"
+    ],
+    "parts": [
+      {
+        "title": "PARTIE 1 — FONDATIONS ACOUSTIQUES & LA PARTITION",
+        "lessons": [
+          {
+            "id": "m00",
+            "title": "00. Roadmap & Méthode",
+            "meta": "Introduction",
+            "quizCount": 0
+          },
+          {
+            "id": "m01",
+            "title": "01. Acoustique & Harmoniques",
+            "meta": "Physique",
+            "quizCount": 0
+          },
+          {
+            "id": "m02",
+            "title": "02. La Portée & Lignes Suppl.",
+            "meta": "Graphie",
+            "quizCount": 0
+          },
+          {
+            "id": "m03",
+            "title": "03. Le Monde des Clés (Sol, Fa, Ut)",
+            "meta": "Hauteurs",
+            "quizCount": 0
+          },
+          {
+            "id": "m04",
+            "title": "04. Nomenclatures & Altérations",
+            "meta": "Signes",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "PARTIE 2 — ARCHITECTURE TEMPORELLE & POLYRYTHMIE",
+        "lessons": [
+          {
+            "id": "m05",
+            "title": "05. Figures de Notes & Silences",
+            "meta": "Durées",
+            "quizCount": 0
+          },
+          {
+            "id": "m06",
+            "title": "06. Prolongations & Articulations",
+            "meta": "Phrasé",
+            "quizCount": 0
+          },
+          {
+            "id": "m07",
+            "title": "07. Mesures Simples vs Composées",
+            "meta": "Métrique",
+            "quizCount": 0
+          },
+          {
+            "id": "m08",
+            "title": "08. Perturbations Rythmiques & N-olets",
+            "meta": "Rythmique",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "PARTIE 3 — INTERVALLES, GAMMES & TONALITÉS",
+        "lessons": [
+          {
+            "id": "m09",
+            "title": "09. Théorie des Intervalles",
+            "meta": "Intervalles",
+            "quizCount": 0
+          },
+          {
+            "id": "m10",
+            "title": "10. Gamme Majeure & Cycle des 5tes",
+            "meta": "Tonalité",
+            "quizCount": 0
+          },
+          {
+            "id": "m11",
+            "title": "11. L'Univers des Gammes Mineures",
+            "meta": "Mode Mineur",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "PARTIE 4 — HARMONIE TONALE & ÉCRITURE SATB",
+        "lessons": [
+          {
+            "id": "m12",
+            "title": "12. Fonctions Tonales & 7 Degrés",
+            "meta": "Tension/Repos",
+            "quizCount": 0
+          },
+          {
+            "id": "m13",
+            "title": "13. Les Triades & Renversements",
+            "meta": "3 Sons",
+            "quizCount": 0
+          },
+          {
+            "id": "m14",
+            "title": "14. Les Tétrades & Triton Résolutif",
+            "meta": "4 Sons",
+            "quizCount": 0
+          },
+          {
+            "id": "m15",
+            "title": "15. Les 5 Cadences Fondamentales",
+            "meta": "Ponctuation",
+            "quizCount": 0
+          },
+          {
+            "id": "m16",
+            "title": "16. Conduite des Voix (SATB)",
+            "meta": "Polyphonie",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "PARTIE 5 — HARMONIE CHROMATIQUE & ÉPOQUE MODERNE",
+        "lessons": [
+          {
+            "id": "m17",
+            "title": "17. Harmonie Chromatique & Altérée",
+            "meta": "Romantisme",
+            "quizCount": 0
+          },
+          {
+            "id": "m18",
+            "title": "18. Le Contrepoint Rigoureux (Fux)",
+            "meta": "5 Espèces",
+            "quizCount": 0
+          },
+          {
+            "id": "m19",
+            "title": "19. L'Harmonie Modale (7 Modes)",
+            "meta": "Modalité",
+            "quizCount": 0
+          },
+          {
+            "id": "m20",
+            "title": "20. Déconstruction & Dodécaphonisme",
+            "meta": "XXe Siècle",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "PARTIE 6 — PRATIQUE, EAR TRAINING & ÉVALUATION",
+        "lessons": [
+          {
+            "id": "m21",
+            "title": "21. Dictionnaire d'Ear Training",
+            "meta": "Oreille",
+            "quizCount": 0
+          },
+          {
+            "id": "m22",
+            "title": "22. Méthode de Déchiffrage à Vue",
+            "meta": "Lecture",
+            "quizCount": 0
+          },
+          {
+            "id": "m23",
+            "title": "23. Grand Lexique des Termes Italiens",
+            "meta": "Nuances",
+            "quizCount": 0
+          },
+          {
+            "id": "m24",
+            "title": "24. Grand Quiz Interactif Final",
+            "meta": "Évaluation",
+            "quizCount": 10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "structures-donnees",
+    "sourceFile": "Cours_Structures_Donnees.html",
+    "title": "Structures de Données Simples — Des Bases au Niveau Intermédiaire",
+    "shortTitle": "Structures de Données",
+    "category": "Développement & Algo",
+    "summary": "Complexité Big-O, tableaux, listes chaînées, piles, files, tables de hachage, arbres, tas binaires et graphes en Python.",
+    "accentHue": 162,
+    "totalLessons": 21,
+    "totalQuizQuestions": 300,
+    "totalChecklistItems": 20,
+    "tools": [
+      "ds-bigo-comparator",
+      "ds-structure-advisor"
+    ],
+    "lessonOrder": [
+      "intro",
+      "roadmap",
+      "m01",
+      "m02",
+      "m03",
+      "m04",
+      "m05",
+      "m06",
+      "m07",
+      "m08",
+      "m09",
+      "m10",
+      "m11",
+      "m12",
+      "m13",
+      "m14",
+      "m15",
+      "projets",
+      "checklist",
+      "plan",
+      "ressources"
+    ],
+    "parts": [
+      {
+        "title": "Bienvenue",
+        "lessons": [
+          {
+            "id": "intro",
+            "title": "C'est quoi une Structure de Données ?",
+            "meta": "Lecture",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Le parcours",
+        "lessons": [
+          {
+            "id": "roadmap",
+            "title": "La Roadmap Visuelle (Bas → Moyen)",
+            "meta": "Vue d'ensemble",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Partie 1 · Les Bases & Structures Linéaires",
+        "lessons": [
+          {
+            "id": "m01",
+            "title": "Mémoire & Big-O simplement",
+            "meta": "Module 01",
+            "quizCount": 20
+          },
+          {
+            "id": "m02",
+            "title": "Tableaux & Listes dynamiques",
+            "meta": "Module 02",
+            "quizCount": 20
+          },
+          {
+            "id": "m03",
+            "title": "Chaînes de caractères & 2 Pointeurs",
+            "meta": "Module 03",
+            "quizCount": 20
+          },
+          {
+            "id": "m04",
+            "title": "Listes chaînées",
+            "meta": "Module 04",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 2 · Piles, Files & Dictionnaires",
+        "lessons": [
+          {
+            "id": "m05",
+            "title": "Les Piles / Stacks",
+            "meta": "Module 05",
+            "quizCount": 20
+          },
+          {
+            "id": "m06",
+            "title": "Les Files / Queues",
+            "meta": "Module 06",
+            "quizCount": 20
+          },
+          {
+            "id": "m07",
+            "title": "Tables de Hachage : dict & set",
+            "meta": "Module 07",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 3 · Récursivité, Recherche & Tri",
+        "lessons": [
+          {
+            "id": "m08",
+            "title": "La Récursivité sans douleur",
+            "meta": "Module 08",
+            "quizCount": 20
+          },
+          {
+            "id": "m09",
+            "title": "Recherche Binaire & Algorithmes de Tri",
+            "meta": "Module 09",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 4 · Arbres & Tas",
+        "lessons": [
+          {
+            "id": "m10",
+            "title": "Arbres Binaires & Parcours",
+            "meta": "Module 10",
+            "quizCount": 20
+          },
+          {
+            "id": "m11",
+            "title": "Arbres Binaires de Recherche / BST",
+            "meta": "Module 11",
+            "quizCount": 20
+          },
+          {
+            "id": "m12",
+            "title": "Tas / Heaps & Files de priorité",
+            "meta": "Module 12",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 5 · Graphes & Atelier Final",
+        "lessons": [
+          {
+            "id": "m13",
+            "title": "Comprendre & Représenter les Graphes",
+            "meta": "Module 13",
+            "quizCount": 20
+          },
+          {
+            "id": "m14",
+            "title": "BFS, DFS & Dijkstra simple",
+            "meta": "Module 14",
+            "quizCount": 20
+          },
+          {
+            "id": "m15",
+            "title": "Module 15 · Lab Pratique Final",
+            "meta": "Module 15 · Lab",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Aller plus loin",
+        "lessons": [
+          {
+            "id": "projets",
+            "title": "5 Projets Pratiques",
+            "meta": "Pratique",
+            "quizCount": 0
+          },
+          {
+            "id": "checklist",
+            "title": "Checklists de Choix & Révision",
+            "meta": "Bilan",
+            "quizCount": 0
+          },
+          {
+            "id": "plan",
+            "title": "Plan d'Étude 6 Semaines",
+            "meta": "Planning",
+            "quizCount": 0
+          },
+          {
+            "id": "ressources",
+            "title": "Simulateur Big-O & Antisèche",
+            "meta": "Outils",
+            "quizCount": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "terraform",
+    "sourceFile": "Cours_Terraform.html",
+    "title": "Devenir Cloud Platform Engineer — Manuel de Terrain Terraform & OpenTofu",
+    "shortTitle": "Terraform & OpenTofu",
+    "category": "Cloud & DevOps",
+    "summary": "Infrastructure as Code, cycle du state, modules d'entreprise, tests automatisés, sécurité IaC, GitOps et FinOps multi-cloud.",
+    "accentHue": 255,
+    "totalLessons": 21,
+    "totalQuizQuestions": 300,
+    "totalChecklistItems": 10,
+    "tools": [],
+    "lessonOrder": [
+      "intro",
+      "roadmap",
+      "core",
+      "m1",
+      "m2",
+      "m3",
+      "m4",
+      "m5",
+      "m6",
+      "m7",
+      "m8",
+      "m9",
+      "m10",
+      "m11",
+      "m12",
+      "m13",
+      "lab-production",
+      "projets",
+      "checklist",
+      "plan",
+      "ressources"
+    ],
+    "parts": [
+      {
+        "title": "Bienvenue",
+        "lessons": [
+          {
+            "id": "intro",
+            "title": "Le métier d'Ingénieur IaC",
+            "meta": "Lecture",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Le parcours",
+        "lessons": [
+          {
+            "id": "roadmap",
+            "title": "La roadmap en une image",
+            "meta": "Vue d'ensemble",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Partie 1 · Fondations & Architecture",
+        "lessons": [
+          {
+            "id": "core",
+            "title": "Architecture Interne & DAG",
+            "meta": "Module 00",
+            "quizCount": 20
+          },
+          {
+            "id": "m1",
+            "title": "Syntaxe HCL2 & Types",
+            "meta": "Module 01",
+            "quizCount": 20
+          },
+          {
+            "id": "m2",
+            "title": "Providers & Plugins gRPC",
+            "meta": "Module 02",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 2 · Le State & Modules Entreprise",
+        "lessons": [
+          {
+            "id": "m3",
+            "title": "Gestion Avancée du State",
+            "meta": "Module 03",
+            "quizCount": 20
+          },
+          {
+            "id": "m4",
+            "title": "Backends & Verrouillage",
+            "meta": "Module 04",
+            "quizCount": 20
+          },
+          {
+            "id": "m5",
+            "title": "Conception de Modules",
+            "meta": "Module 05",
+            "quizCount": 20
+          },
+          {
+            "id": "m6",
+            "title": "Multi-Env & Terragrunt",
+            "meta": "Module 06",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 3 · Cycles de Vie, Sécurité & Tests",
+        "lessons": [
+          {
+            "id": "m7",
+            "title": "Cycle de Vie & Dépendances",
+            "meta": "Module 07",
+            "quizCount": 20
+          },
+          {
+            "id": "m8",
+            "title": "Chirurgie d'État & Refactoring",
+            "meta": "Module 08",
+            "quizCount": 20
+          },
+          {
+            "id": "m9",
+            "title": "Secrets & Sécurité IaC",
+            "meta": "Module 09",
+            "quizCount": 20
+          },
+          {
+            "id": "m10",
+            "title": "Tests : tftest, Terratest, OPA",
+            "meta": "Module 10",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 4 · GitOps, FinOps & OpenTofu",
+        "lessons": [
+          {
+            "id": "m11",
+            "title": "CI/CD, GitOps & Atlantis",
+            "meta": "Module 11",
+            "quizCount": 20
+          },
+          {
+            "id": "m12",
+            "title": "FinOps & Infracost",
+            "meta": "Module 12",
+            "quizCount": 20
+          },
+          {
+            "id": "m13",
+            "title": "OpenTofu & Post-BSL",
+            "meta": "Module 13",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Atelier Pratique AWS Production",
+        "lessons": [
+          {
+            "id": "lab-production",
+            "title": "Atelier AWS Haute Dispo",
+            "meta": "Projet Repo",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Aller plus loin",
+        "lessons": [
+          {
+            "id": "projets",
+            "title": "Projets de portfolio",
+            "meta": "Pratique",
+            "quizCount": 0
+          },
+          {
+            "id": "checklist",
+            "title": "Checklist de Production",
+            "meta": "Bilan",
+            "quizCount": 0
+          },
+          {
+            "id": "plan",
+            "title": "Plan d'étude & Certification",
+            "meta": "Planning",
+            "quizCount": 0
+          },
+          {
+            "id": "ressources",
+            "title": "Ressources & Veille IaC",
+            "meta": "Lecture",
+            "quizCount": 0
+          }
+        ]
+      }
+    ]
+  }
+]
