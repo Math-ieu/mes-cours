@@ -107,7 +107,7 @@ export function CatalogDashboard({ catalog }: CatalogDashboardProps) {
               <div>
                 <h1 className="page-title">Catalogue des cours</h1>
               <p className="page-lead">
-                Huit cours complets réunis dans un seul environnement de lecture, d&apos;évaluation par quiz et de simulation technique.
+                Neuf cours complets réunis dans un seul environnement de lecture, d&apos;évaluation par quiz et de simulation technique.
               </p>
               <div className="hero-actions">
                 <Link href={resumeTarget.href} className="btn btn-primary">

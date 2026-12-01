@@ -1435,6 +1435,257 @@
     ]
   },
   {
+    "slug": "soc-blue-team",
+    "sourceFile": "Cours_SOC_Blue_Team.html",
+    "title": "Analyste SOC & Blue Team — Manuel de Terrain",
+    "shortTitle": "SOC & Blue Teaming",
+    "category": "Sécurité & GRC",
+    "summary": "Télémétrie Windows/Linux & Sysmon, SIEM/SOAR, Detection Engineering Sigma/YARA, réponse aux incidents, forensique, CTI, Threat Hunting et détection Cloud/AD.",
+    "accentHue": 192,
+    "totalLessons": 27,
+    "totalQuizQuestions": 420,
+    "totalChecklistItems": 40,
+    "tools": [],
+    "lessonOrder": [
+      "intro",
+      "roadmap",
+      "m01",
+      "m02",
+      "m03",
+      "m04",
+      "m05",
+      "m06",
+      "m07",
+      "m08",
+      "m09",
+      "m10",
+      "m11",
+      "m12",
+      "m13",
+      "m14",
+      "m15",
+      "m16",
+      "m17",
+      "m18",
+      "m19",
+      "m20",
+      "lab-production",
+      "projets",
+      "checklist",
+      "plan",
+      "ressources"
+    ],
+    "parts": [
+      {
+        "title": "Bienvenue",
+        "lessons": [
+          {
+            "id": "intro",
+            "title": "Le métier d'Analyste SOC & Blue Team",
+            "meta": "Lecture",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Le parcours",
+        "lessons": [
+          {
+            "id": "roadmap",
+            "title": "La roadmap en une image",
+            "meta": "Vue d'ensemble",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Partie 1 · Fondations SOC & Télémétrie",
+        "lessons": [
+          {
+            "id": "m01",
+            "title": "Métier SOC & Blue Team",
+            "meta": "Module 01",
+            "quizCount": 20
+          },
+          {
+            "id": "m02",
+            "title": "Cadres ATT&CK, Kill Chain & D3FEND",
+            "meta": "Module 02",
+            "quizCount": 20
+          },
+          {
+            "id": "m03",
+            "title": "Télémétrie Windows, Linux & Sysmon",
+            "meta": "Module 03",
+            "quizCount": 20
+          },
+          {
+            "id": "m04",
+            "title": "Pipelines de logs & Normalisation",
+            "meta": "Module 04",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 2 · SIEM, Detection Engineering & Endpoint",
+        "lessons": [
+          {
+            "id": "m05",
+            "title": "SIEM : Splunk, Sentinel, Elastic, Wazuh",
+            "meta": "Module 05",
+            "quizCount": 20
+          },
+          {
+            "id": "m06",
+            "title": "Detection Engineering & Sigma",
+            "meta": "Module 06",
+            "quizCount": 20
+          },
+          {
+            "id": "m07",
+            "title": "Détection réseau : Suricata, Zeek & YARA",
+            "meta": "Module 07",
+            "quizCount": 20
+          },
+          {
+            "id": "m08",
+            "title": "EDR/XDR & Visibilité Endpoint",
+            "meta": "Module 08",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 3 · Triage, Réponse aux Incidents & Forensique",
+        "lessons": [
+          {
+            "id": "m09",
+            "title": "Triage d'alertes & Analyse de phishing",
+            "meta": "Module 09",
+            "quizCount": 20
+          },
+          {
+            "id": "m10",
+            "title": "Incident Response NIST & SANS",
+            "meta": "Module 10",
+            "quizCount": 20
+          },
+          {
+            "id": "m11",
+            "title": "Forensique Windows",
+            "meta": "Module 11",
+            "quizCount": 20
+          },
+          {
+            "id": "m12",
+            "title": "Forensique mémoire, Linux & Malware",
+            "meta": "Module 12",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 4 · CTI, Hunting, Automatisation & Identité",
+        "lessons": [
+          {
+            "id": "m13",
+            "title": "Cyber Threat Intelligence",
+            "meta": "Module 13",
+            "quizCount": 20
+          },
+          {
+            "id": "m14",
+            "title": "Threat Hunting",
+            "meta": "Module 14",
+            "quizCount": 20
+          },
+          {
+            "id": "m15",
+            "title": "SOAR & Automatisation",
+            "meta": "Module 15",
+            "quizCount": 20
+          },
+          {
+            "id": "m16",
+            "title": "Détection Active Directory & Identité",
+            "meta": "Module 16",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 5 · Cloud, Purple Team & Pilotage",
+        "lessons": [
+          {
+            "id": "m17",
+            "title": "Détection Cloud & Conteneurs",
+            "meta": "Module 17",
+            "quizCount": 20
+          },
+          {
+            "id": "m18",
+            "title": "Deception & Défense active",
+            "meta": "Module 18",
+            "quizCount": 20
+          },
+          {
+            "id": "m19",
+            "title": "Purple Teaming & Émulation d'adversaire",
+            "meta": "Module 19",
+            "quizCount": 20
+          },
+          {
+            "id": "m20",
+            "title": "Pilotage, Métriques & Maturité du SOC",
+            "meta": "Module 20",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Atelier Pratique Production",
+        "lessons": [
+          {
+            "id": "lab-production",
+            "title": "Lab : Mini-SOC open source",
+            "meta": "Module 21 · Lab",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Aller plus loin",
+        "lessons": [
+          {
+            "id": "projets",
+            "title": "Projets portfolio",
+            "meta": "Pratique",
+            "quizCount": 0
+          },
+          {
+            "id": "checklist",
+            "title": "Checklist de l'analyste SOC",
+            "meta": "Bilan",
+            "quizCount": 0
+          },
+          {
+            "id": "plan",
+            "title": "Plan d'apprentissage 16 semaines",
+            "meta": "Planning",
+            "quizCount": 0
+          },
+          {
+            "id": "ressources",
+            "title": "Ressources & Outils",
+            "meta": "Outils",
+            "quizCount": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "structures-donnees",
     "sourceFile": "Cours_Structures_Donnees.html",
     "title": "Structures de Données Simples — Des Bases au Niveau Intermédiaire",

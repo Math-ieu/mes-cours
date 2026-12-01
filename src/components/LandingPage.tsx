@@ -28,10 +28,10 @@ const DISCIPLINES = [
   {
     icon: ShieldCheck,
     name: "Sécurité & GRC",
-    courses: "AppSec & DevSecOps · Ethical Hacking · GRC, ISO 2700x & EBIOS",
+    courses: "AppSec & DevSecOps · Ethical Hacking · GRC, ISO 2700x & EBIOS · SOC & Blue Teaming",
     details:
-      "Modélisation des menaces, sécurité Web/API/LLM, pentest réseau et Active Directory, gouvernance SMSI ISO 27001, analyse de risques EBIOS RM, NIS2 et DORA.",
-    image: "/images/courses/grc-iso-ebios.jpg",
+      "Modélisation des menaces, sécurité Web/API/LLM, pentest réseau et AD, détection SIEM/Sigma, SOC, forensique & IR, gouvernance SMSI ISO 27001, EBIOS RM, NIS2 et DORA.",
+    image: "/images/courses/soc-blue-team.jpg",
   },
   {
     icon: Cpu,
@@ -77,7 +77,7 @@ export function LandingPage({ stats }: LandingPageProps) {
                 Maîtrisez l&apos;ingénierie logicielle, la sécurité et le cloud dans un seul espace d&apos;étude.
               </h1>
               <p className="home-hero-lead">
-                <strong>Mes Cours</strong> réunit huit parcours techniques complets avec cours structurés, schémas vectoriels, quiz corrigés, simulateurs interactifs et sauvegarde automatique de votre progression sur votre compte.
+                <strong>Mes Cours</strong> réunit neuf parcours techniques complets avec cours structurés, schémas vectoriels, quiz corrigés, simulateurs interactifs et sauvegarde automatique de votre progression sur votre compte.
               </p>
 
               <div className="home-hero-actions">
@@ -107,7 +107,7 @@ export function LandingPage({ stats }: LandingPageProps) {
               <p className="home-hero-note">
                 {user
                   ? `Connecté en tant que ${user.displayName} — votre avancement est synchronisé automatiquement.`
-                  : "L'accès complet au catalogue des 8 cours s'ouvre après connexion afin de sauvegarder votre progression."}
+                  : "L'accès complet au catalogue des 9 cours s'ouvre après connexion afin de sauvegarder votre progression."}
               </p>
             </div>
 
@@ -120,7 +120,7 @@ export function LandingPage({ stats }: LandingPageProps) {
                 />
                 <div className="home-showcase-caption">
                   <span>Sécurité &amp; GRC</span>
-                  <span className="mono-num">3 parcours</span>
+                  <span className="mono-num">4 parcours</span>
                 </div>
               </div>
 
@@ -272,8 +272,8 @@ export function LandingPage({ stats }: LandingPageProps) {
               </h2>
               <p className="home-cta-desc">
                 {user
-                  ? "Retrouvez l'ensemble des 8 parcours en vue liste ou cartes illustrées et suivez vos scores par module."
-                  : "Créez votre identifiant en quelques secondes pour débloquer les 8 cours et enregistrer durablement votre progression."}
+                  ? "Retrouvez l'ensemble des 9 parcours en vue liste ou cartes illustrées et suivez vos scores par module."
+                  : "Créez votre identifiant en quelques secondes pour débloquer les 9 cours et enregistrer durablement votre progression."}
               </p>
             </div>
 

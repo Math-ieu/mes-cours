@@ -72,6 +72,14 @@ COURSE_SPECS = [
         "accentHue": 215,
     },
     {
+        "slug": "soc-blue-team",
+        "file": "Cours_SOC_Blue_Team.html",
+        "shortTitle": "SOC & Blue Teaming",
+        "category": "Sécurité & GRC",
+        "summary": "Télémétrie Windows/Linux & Sysmon, SIEM/SOAR, Detection Engineering Sigma/YARA, réponse aux incidents, forensique, CTI, Threat Hunting et détection Cloud/AD.",
+        "accentHue": 192,
+    },
+    {
         "slug": "structures-donnees",
         "file": "Cours_Structures_Donnees.html",
         "shortTitle": "Structures de Données",
