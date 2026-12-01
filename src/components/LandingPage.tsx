@@ -8,7 +8,6 @@ import {
   CheckCircle2,
   Cpu,
   Layers,
-  Music,
   ShieldCheck,
   Terminal,
   UserCheck,
@@ -58,14 +57,6 @@ const DISCIPLINES = [
       "Architecture Clean/DDD, performances mémoire CLR, ASP.NET Core et cloud natif, complexité algorithmique Big-O, arbres, tables de hachage et graphes.",
     image: "/images/courses/structures-donnees.jpg",
   },
-  {
-    icon: Music,
-    name: "Arts & Musique",
-    courses: "Solfège & Harmonie",
-    details:
-      "Acoustique physique, lecture fluide sur portée, figures rythmiques et polyrythmie, intervalles, gammes majeures/mineures, harmonie SATB et ear training.",
-    image: "/images/courses/solfege-musique.jpg",
-  },
 ];
 
 export function LandingPage({ stats }: LandingPageProps) {
@@ -83,10 +74,10 @@ export function LandingPage({ stats }: LandingPageProps) {
             <div className="home-hero-copy">
               <p className="home-eyebrow">Plateforme d&apos;apprentissage unifiée</p>
               <h1 className="home-hero-title">
-                Maîtrisez l&apos;ingénierie, la sécurité et la musique dans un seul espace d&apos;étude.
+                Maîtrisez l&apos;ingénierie logicielle, la sécurité et le cloud dans un seul espace d&apos;étude.
               </h1>
               <p className="home-hero-lead">
-                <strong>Mes Cours</strong> réunit neuf parcours techniques et théoriques complets avec cours structurés, schémas vectoriels, quiz corrigés, simulateurs interactifs et sauvegarde automatique de votre progression sur votre compte.
+                <strong>Mes Cours</strong> réunit huit parcours techniques complets avec cours structurés, schémas vectoriels, quiz corrigés, simulateurs interactifs et sauvegarde automatique de votre progression sur votre compte.
               </p>
 
               <div className="home-hero-actions">
@@ -116,7 +107,7 @@ export function LandingPage({ stats }: LandingPageProps) {
               <p className="home-hero-note">
                 {user
                   ? `Connecté en tant que ${user.displayName} — votre avancement est synchronisé automatiquement.`
-                  : "L'accès complet au catalogue des 9 cours s'ouvre après connexion afin de sauvegarder votre progression."}
+                  : "L'accès complet au catalogue des 8 cours s'ouvre après connexion afin de sauvegarder votre progression."}
               </p>
             </div>
 
@@ -147,13 +138,13 @@ export function LandingPage({ stats }: LandingPageProps) {
                 </div>
                 <div className="home-showcase-mini">
                   <img
-                    src="/images/courses/solfege-musique.jpg"
+                    src="/images/courses/csharp-dotnet.jpg"
                     alt=""
                     className="home-showcase-img"
                   />
                   <div className="home-showcase-caption">
-                    <span>Dev &amp; Musique</span>
-                    <span className="mono-num">3 parcours</span>
+                    <span>Développement &amp; Algo</span>
+                    <span className="mono-num">2 parcours</span>
                   </div>
                 </div>
               </div>
@@ -240,7 +231,7 @@ export function LandingPage({ stats }: LandingPageProps) {
           <div className="home-container">
             <div className="home-section-header">
               <p className="home-eyebrow">Programme de formation</p>
-              <h2 className="home-section-title">Cinq domaines complémentaires, du code au solfège</h2>
+              <h2 className="home-section-title">Quatre pôles d&apos;expertise, du code au cloud sécurisé</h2>
               <p className="home-section-desc">
                 Explorez les grands thèmes ci-dessous, puis connectez-vous pour ouvrir le catalogue en mode liste ou cartes illustrées.
               </p>
@@ -281,8 +272,8 @@ export function LandingPage({ stats }: LandingPageProps) {
               </h2>
               <p className="home-cta-desc">
                 {user
-                  ? "Retrouvez l'ensemble des 9 parcours en vue liste ou cartes illustrées et suivez vos scores par module."
-                  : "Créez votre identifiant en quelques secondes pour débloquer les 9 cours et enregistrer durablement votre progression."}
+                  ? "Retrouvez l'ensemble des 8 parcours en vue liste ou cartes illustrées et suivez vos scores par module."
+                  : "Créez votre identifiant en quelques secondes pour débloquer les 8 cours et enregistrer durablement votre progression."}
               </p>
             </div>
 
@@ -313,7 +304,7 @@ export function LandingPage({ stats }: LandingPageProps) {
             <div>
               <h3 className="landing-footer-brand">Mes Cours</h3>
               <p className="landing-footer-text">
-                Plateforme unifiée de formation approfondie en ingénierie logicielle, cybersécurité, systèmes distribués, intelligence artificielle et solfège.
+                Plateforme unifiée de formation approfondie en ingénierie logicielle, cybersécurité, systèmes distribués, cloud et intelligence artificielle.
               </p>
             </div>
 

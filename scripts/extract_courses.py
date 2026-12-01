@@ -72,14 +72,6 @@ COURSE_SPECS = [
         "accentHue": 215,
     },
     {
-        "slug": "solfege-musique",
-        "file": "Cours_Solfege_Musique.html",
-        "shortTitle": "Solfège & Harmonie",
-        "category": "Arts & Musique",
-        "summary": "Acoustique, lecture de partitions, polyrythmie, intervalles, gammes, harmonie tonale SATB, chromatisme et ear training.",
-        "accentHue": 35,
-    },
-    {
         "slug": "structures-donnees",
         "file": "Cours_Structures_Donnees.html",
         "shortTitle": "Structures de Données",
