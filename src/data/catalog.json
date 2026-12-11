@@ -667,6 +667,232 @@
     ]
   },
   {
+    "slug": "cve-cwe-cvss-epss",
+    "sourceFile": "Cours_CVE_CWE_CVSS_EPSS.html",
+    "title": "Gestion des Vulnérabilités : CVE, CWE, CVSS & EPSS — Manuel de Référence",
+    "shortTitle": "CVE, CWE, CVSS & EPSS",
+    "category": "Sécurité & GRC",
+    "summary": "Écosystème CVE/CNA/NVD/OSV, taxonomie CWE et CAPEC, scoring CVSS v3.1 et v4.0 (MacroVectors), prédiction EPSS, CISA KEV, SSVC, SBOM/VEX et gouvernance RBVM.",
+    "accentHue": 345,
+    "totalLessons": 23,
+    "totalQuizQuestions": 340,
+    "totalChecklistItems": 32,
+    "tools": [
+      "vuln-cvss-v4-comparator",
+      "vuln-epss-ssvc-prioritizer"
+    ],
+    "lessonOrder": [
+      "intro",
+      "roadmap",
+      "m01",
+      "m02",
+      "m03",
+      "m04",
+      "m05",
+      "m06",
+      "m07",
+      "m08",
+      "m09",
+      "m10",
+      "m11",
+      "m12",
+      "m13",
+      "m14",
+      "m15",
+      "m16",
+      "lab-production",
+      "projets",
+      "checklist",
+      "plan",
+      "ressources"
+    ],
+    "parts": [
+      {
+        "title": "Bienvenue",
+        "lessons": [
+          {
+            "id": "intro",
+            "title": "L'écosystème CVE, CWE, CVSS & EPSS",
+            "meta": "Introduction",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Le parcours",
+        "lessons": [
+          {
+            "id": "roadmap",
+            "title": "La roadmap en une image",
+            "meta": "Vue d'ensemble",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Partie 1 · Fondations & Écosystème CVE",
+        "lessons": [
+          {
+            "id": "m01",
+            "title": "Anatomie CVE, CNAs & JSON 5.1",
+            "meta": "Module 01",
+            "quizCount": 20
+          },
+          {
+            "id": "m02",
+            "title": "NVD, CPE 2.3, PURL, OSV & EUVD",
+            "meta": "Module 02",
+            "quizCount": 20
+          },
+          {
+            "id": "m03",
+            "title": "CVD, PSIRT, CSAF 2.0 & VEX",
+            "meta": "Module 03",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 2 · Taxonomie CWE, CAPEC & Causes Racines",
+        "lessons": [
+          {
+            "id": "m04",
+            "title": "Architecture CWE, Vues & Graphes",
+            "meta": "Module 04",
+            "quizCount": 20
+          },
+          {
+            "id": "m05",
+            "title": "CWE Top 25 & Classes Critiques",
+            "meta": "Module 05",
+            "quizCount": 20
+          },
+          {
+            "id": "m06",
+            "title": "Root Cause Mapping, CAPEC & SAST",
+            "meta": "Module 06",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 3 · Scoring CVSS v3.1 & v4.0",
+        "lessons": [
+          {
+            "id": "m07",
+            "title": "CVSS v3.1 : Équations & Limites",
+            "meta": "Module 07",
+            "quizCount": 20
+          },
+          {
+            "id": "m08",
+            "title": "CVSS v4.0 : AT, VC/SC & Supplemental",
+            "meta": "Module 08",
+            "quizCount": 20
+          },
+          {
+            "id": "m09",
+            "title": "MacroVectors EQ1–EQ6 & Simulateur",
+            "meta": "Module 09 · Outil",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 4 · EPSS, KEV & Science de la Priorisation",
+        "lessons": [
+          {
+            "id": "m10",
+            "title": "EPSS : Modèle ML, Features & API",
+            "meta": "Module 10",
+            "quizCount": 20
+          },
+          {
+            "id": "m11",
+            "title": "Efficiency, Coverage & Courbes PR",
+            "meta": "Module 11",
+            "quizCount": 20
+          },
+          {
+            "id": "m12",
+            "title": "CISA KEV, SSVC & Simulateur Unifié",
+            "meta": "Module 12 · Outil",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 5 · Supply Chain, Cas Réels & Gouvernance",
+        "lessons": [
+          {
+            "id": "m13",
+            "title": "SBOM, Reachability & VEX en CI/CD",
+            "meta": "Module 13",
+            "quizCount": 20
+          },
+          {
+            "id": "m14",
+            "title": "Pipelines ETL, Déduplication & DefectDojo",
+            "meta": "Module 14",
+            "quizCount": 20
+          },
+          {
+            "id": "m15",
+            "title": "6 Études de Cas Forensiques CVE",
+            "meta": "Module 15",
+            "quizCount": 20
+          },
+          {
+            "id": "m16",
+            "title": "Gouvernance RBVM/CTEM & CRA/NIS2",
+            "meta": "Module 16",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Atelier Pratique Production",
+        "lessons": [
+          {
+            "id": "lab-production",
+            "title": "Lab : Moteur RBVM Python + CI/CD",
+            "meta": "Lab Production",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Aller plus loin",
+        "lessons": [
+          {
+            "id": "projets",
+            "title": "Projets portfolio",
+            "meta": "Pratique",
+            "quizCount": 0
+          },
+          {
+            "id": "checklist",
+            "title": "Checklist Vulnerability Manager",
+            "meta": "Bilan",
+            "quizCount": 0
+          },
+          {
+            "id": "plan",
+            "title": "Plan d'apprentissage 12 semaines",
+            "meta": "Planning",
+            "quizCount": 0
+          },
+          {
+            "id": "ressources",
+            "title": "Ressources, APIs & Outils",
+            "meta": "Références",
+            "quizCount": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "ethical-hacking",
     "sourceFile": "Cours_Ethical_Hacking_Pentest.html",
     "title": "Devenir Ethical Hacker & Pentester — Manuel de Terrain Assaut Numérique & Red Team",

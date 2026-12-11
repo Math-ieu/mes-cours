@@ -6,6 +6,7 @@ import { PentestCvssV31Calculator, PentestHashcatCalculator } from "./PentestCal
 import { GrcEbiosRmCalculator, GrcIsoAuditCalculator } from "./GrcCalculators";
 import { K8sCheatSheetWidget, K8sClusterSizingCalculator, K8sHpaSimulator } from "./KubernetesTools";
 import { DsBigOComparator, DsStructureAdvisor } from "./DataStructuresTools";
+import { VulnCvssV4Comparator, VulnEpssSsvcPrioritizer } from "./VulnScoringTools";
 
 export function CourseToolRenderer({ toolId }: { toolId: string }) {
   switch (toolId) {
@@ -31,6 +32,10 @@ export function CourseToolRenderer({ toolId }: { toolId: string }) {
       return <DsBigOComparator />;
     case "ds-structure-advisor":
       return <DsStructureAdvisor />;
+    case "vuln-cvss-v4-comparator":
+      return <VulnCvssV4Comparator />;
+    case "vuln-epss-ssvc-prioritizer":
+      return <VulnEpssSsvcPrioritizer />;
     default:
       return null;
   }

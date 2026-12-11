@@ -119,7 +119,7 @@ export function SearchModal({ open, onClose }: SearchModalProps) {
         className="search-dialog"
         role="dialog"
         aria-modal="true"
-        aria-label="Recherche globale dans les 9 cours"
+        aria-label="Recherche globale dans le catalogue des cours"
       >
         <div className="search-input-row">
           <Search size={18} strokeWidth={1.75} aria-hidden="true" />
@@ -129,7 +129,7 @@ export function SearchModal({ open, onClose }: SearchModalProps) {
             className="search-input-field"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Rechercher un concept, outil, clause ISO, commande kubectl, algorithme..."
+            placeholder="Rechercher un concept, CVE, CWE, CVSS, EPSS, clause ISO, commande kubectl, algorithme..."
           />
           <button
             type="button"
@@ -143,11 +143,11 @@ export function SearchModal({ open, onClose }: SearchModalProps) {
 
         <div className="search-results-list">
           {loading && (
-            <div className="search-empty-state">Chargement de l&apos;index des 9 cours...</div>
+            <div className="search-empty-state">Chargement de l&apos;index du catalogue...</div>
           )}
           {!loading && query.trim().length < 2 && (
             <div className="search-empty-state">
-              Saisissez au moins 2 caractères pour rechercher parmi les 217 leçons.
+              Saisissez au moins 2 caractères pour rechercher parmi l&apos;ensemble des leçons du catalogue.
             </div>
           )}
           {!loading && query.trim().length >= 2 && matches.length === 0 && (

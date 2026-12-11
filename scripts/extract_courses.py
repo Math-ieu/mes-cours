@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-ETL idempotent extrayant les 9 cours HTML (/home/mathieu/Projets/MES-COURS/Cours_*.html)
+ETL idempotent extrayant les 10 cours HTML (/home/mathieu/Projets/MES-COURS/Cours_*.html)
 vers des fichiers JSON typés dans platform/src/data/ et un index de recherche global
 dans platform/public/data/search-index.json.
 """
@@ -46,6 +46,14 @@ COURSE_SPECS = [
         "category": "Développement & Algo",
         "summary": "Fondations C# et CLR, ASP.NET Core Web, architecture Clean/DDD, performances mémoire, observabilité et cloud natif.",
         "accentHue": 265,
+    },
+    {
+        "slug": "cve-cwe-cvss-epss",
+        "file": "Cours_CVE_CWE_CVSS_EPSS.html",
+        "shortTitle": "CVE, CWE, CVSS & EPSS",
+        "category": "Sécurité & GRC",
+        "summary": "Écosystème CVE/CNA/NVD/OSV, taxonomie CWE et CAPEC, scoring CVSS v3.1 et v4.0 (MacroVectors), prédiction EPSS, CISA KEV, SSVC, SBOM/VEX et gouvernance RBVM.",
+        "accentHue": 345,
     },
     {
         "slug": "ethical-hacking",
@@ -266,6 +274,10 @@ def detect_tool_id(node: Node) -> Optional[str]:
         return "ds-bigo-comparator"
     if "struct-need" in inner_ids:
         return "ds-structure-advisor"
+    if "cvss4-av" in inner_ids:
+        return "vuln-cvss-v4-comparator"
+    if "ssvc-exp" in inner_ids:
+        return "vuln-epss-ssvc-prioritizer"
     return None
 
 
