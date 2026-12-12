@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-ETL idempotent extrayant les 11 cours HTML (/home/mathieu/Projets/MES-COURS/Cours_*.html)
+ETL idempotent extrayant les 14 cours HTML (/home/mathieu/Projets/MES-COURS/Cours_*.html)
 vers des fichiers JSON typés dans platform/src/data/ et un index de recherche global
 dans platform/public/data/search-index.json.
 """
@@ -30,6 +30,14 @@ COURSE_SPECS = [
         "category": "Intelligence Artificielle",
         "summary": "Du socle mathématique et ML classique aux architectures Deep Learning, LLM, RAG, agents et MLOps en production.",
         "accentHue": 235,
+    },
+    {
+        "slug": "ai-security",
+        "file": "Cours_AI_Security.html",
+        "shortTitle": "AI Security & Red Teaming",
+        "category": "Sécurité & GRC",
+        "summary": "OWASP LLM Top 10 & Agentic AI, MITRE ATLAS, MAESTRO, Prompt Injection, sécurité RAG/MCP, Supply Chain ML (Pickle/Safetensors/AI-BOM), Red Teaming (Garak/PyRIT/Promptfoo) et EU AI Act.",
+        "accentHue": 315,
     },
     {
         "slug": "appsec-devsecops",
@@ -64,6 +72,14 @@ COURSE_SPECS = [
         "accentHue": 16,
     },
     {
+        "slug": "git-clean-architecture",
+        "file": "Cours_Git_Clean_Architecture.html",
+        "shortTitle": "Git & Clean Architecture",
+        "category": "Développement & Algo",
+        "summary": "Git Internals (DAG, Blobs/Trees, Reflog, Bisect, Worktrees), Trunk-Based & ADRs, SOLID, Refactoring Legacy, DDD stratégique/tactique, Architecture Hexagonale, CQRS/Outbox, TDD & métriques DORA.",
+        "accentHue": 148,
+    },
+    {
         "slug": "grc-iso-ebios",
         "file": "Cours_GRC_ISO2700x_EBIOS.html",
         "shortTitle": "GRC, ISO 2700x et EBIOS",
@@ -78,6 +94,14 @@ COURSE_SPECS = [
         "category": "Cloud & DevOps",
         "summary": "Control plane, réseau CNI/Gateway API, stockage CSI, sécurité CKS, autoscaling HPA/KEDA, GitOps ArgoCD et Day-2 Ops.",
         "accentHue": 215,
+    },
+    {
+        "slug": "reseaux-tcpip",
+        "file": "Cours_Reseaux_TCPIP.html",
+        "shortTitle": "Réseaux & TCP/IP",
+        "category": "Cloud & DevOps",
+        "summary": "Modèles OSI/TCP-IP, Ethernet/VLAN/VXLAN, IPv4 CIDR/VLSM, IPv6/NDP, NAT/Conntrack, routage OSPF/IS-IS/BGP/RPKI, TCP/BBR, QUIC/HTTP/3, DNSSEC, TLS 1.3, nftables, tcpdump et eBPF/XDP.",
+        "accentHue": 200,
     },
     {
         "slug": "soc-blue-team",
@@ -290,6 +314,18 @@ def detect_tool_id(node: Node) -> Optional[str]:
         return "linux-chmod-umask-calc"
     if "use-load" in inner_ids:
         return "linux-perf-use-diagnoser"
+    if "cidr-ip" in inner_ids:
+        return "net-cidr-subnet-calc"
+    if "lat-rtt" in inner_ids:
+        return "net-latency-bdp-sim"
+    if "aisec-autonomy" in inner_ids:
+        return "aisec-agent-risk-calc"
+    if "aiact-domain" in inner_ids:
+        return "aisec-aiact-classifier"
+    if "arch-domain" in inner_ids:
+        return "craft-arch-advisor"
+    if "git-scenario" in inner_ids:
+        return "craft-git-recovery"
     return None
 
 

@@ -8,6 +8,9 @@ import { K8sCheatSheetWidget, K8sClusterSizingCalculator, K8sHpaSimulator } from
 import { DsBigOComparator, DsStructureAdvisor } from "./DataStructuresTools";
 import { VulnCvssV4Comparator, VulnEpssSsvcPrioritizer } from "./VulnScoringTools";
 import { LinuxChmodUmaskCalculator, LinuxPerfUseDiagnoser } from "./LinuxSystemTools";
+import { NetworkCidrCalculator, NetworkLatencyBdpSimulator } from "./NetworkTools";
+import { AiSecAgentRiskCalculator, AiSecAiActClassifier } from "./AiSecurityTools";
+import { CraftArchitectureAdvisor, CraftGitRecoveryAssistant } from "./CraftArchitectureTools";
 
 export function CourseToolRenderer({ toolId }: { toolId: string }) {
   switch (toolId) {
@@ -41,6 +44,18 @@ export function CourseToolRenderer({ toolId }: { toolId: string }) {
       return <LinuxChmodUmaskCalculator />;
     case "linux-perf-use-diagnoser":
       return <LinuxPerfUseDiagnoser />;
+    case "net-cidr-subnet-calc":
+      return <NetworkCidrCalculator />;
+    case "net-latency-bdp-sim":
+      return <NetworkLatencyBdpSimulator />;
+    case "aisec-agent-risk-calc":
+      return <AiSecAgentRiskCalculator />;
+    case "aisec-aiact-classifier":
+      return <AiSecAiActClassifier />;
+    case "craft-arch-advisor":
+      return <CraftArchitectureAdvisor />;
+    case "craft-git-recovery":
+      return <CraftGitRecoveryAssistant />;
     default:
       return null;
   }

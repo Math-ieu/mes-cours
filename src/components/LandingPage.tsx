@@ -28,9 +28,9 @@ const DISCIPLINES = [
   {
     icon: ShieldCheck,
     name: "Sécurité & GRC",
-    courses: "AppSec & DevSecOps · CVE, CWE, CVSS & EPSS · Ethical Hacking · GRC, ISO 2700x & EBIOS · SOC & Blue Teaming",
+    courses: "AI Security & Red Teaming · AppSec & DevSecOps · CVE, CWE, CVSS & EPSS · Ethical Hacking · GRC, ISO 2700x & EBIOS · SOC & Blue Teaming",
     details:
-      "Modélisation des menaces, sécurité Web/API/LLM, gestion des vulnérabilités (CVE/CWE/CVSS v4.0/EPSS/KEV/SSVC), pentest réseau et AD, détection SIEM/Sigma, SOC, forensique & IR, gouvernance SMSI ISO 27001, EBIOS RM, NIS2, DORA et CRA.",
+      "Sécurité de l'IA & Red Teaming LLM (OWASP LLM/Agentic, MITRE ATLAS, MCP, EU AI Act), AppSec/DevSecOps, vulnérabilités (CVE/CVSS v4.0/EPSS/SSVC), pentest & AD, détection SIEM/Sigma, SOC, forensique, ISO 27001, EBIOS RM, NIS2 et DORA.",
     image: "/images/courses/soc-blue-team.jpg",
   },
   {
@@ -44,17 +44,17 @@ const DISCIPLINES = [
   {
     icon: Layers,
     name: "Cloud & DevOps",
-    courses: "Kubernetes · Systèmes & Commandes Linux · Terraform & OpenTofu",
+    courses: "Kubernetes · Réseaux & TCP/IP · Systèmes & Commandes Linux · Terraform & OpenTofu",
     details:
-      "Architecture OS & noyau Linux, ligne de commande avancée, Bash, systemd, réseau nftables, orchestration de clusters Kubernetes, sécurité CKS, GitOps ArgoCD, Terraform IaC et FinOps multi-cloud.",
+      "Réseaux TCP/IP, routage OSPF/BGP/RPKI, DNSSEC, TLS 1.3, QUIC & eBPF/XDP, architecture OS & noyau Linux, Bash, systemd, nftables, clusters Kubernetes CKS, GitOps ArgoCD, Terraform IaC et FinOps multi-cloud.",
     image: "/images/courses/kubernetes.jpg",
   },
   {
     icon: Terminal,
     name: "Développement & Algo",
-    courses: "C# & .NET · Structures de Données",
+    courses: "C# & .NET · Git & Clean Architecture · Structures de Données",
     details:
-      "Architecture Clean/DDD, performances mémoire CLR, ASP.NET Core et cloud natif, complexité algorithmique Big-O, arbres, tables de hachage et graphes.",
+      "Git Internals (DAG, rebase, reflog, bisect), SOLID, DDD stratégique/tactique, Architecture Hexagonale, CQRS, TDD & métriques DORA, C#/.NET Core, complexité algorithmique Big-O, arbres, tables de hachage et graphes.",
     image: "/images/courses/structures-donnees.jpg",
   },
 ];

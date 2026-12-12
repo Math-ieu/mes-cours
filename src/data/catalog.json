@@ -209,6 +209,232 @@
     ]
   },
   {
+    "slug": "ai-security",
+    "sourceFile": "Cours_AI_Security.html",
+    "title": "Sécurité de l'IA & Red Teaming LLM — Manuel de Terrain AI Security",
+    "shortTitle": "AI Security & Red Teaming",
+    "category": "Sécurité & GRC",
+    "summary": "OWASP LLM Top 10 & Agentic AI, MITRE ATLAS, MAESTRO, Prompt Injection, sécurité RAG/MCP, Supply Chain ML (Pickle/Safetensors/AI-BOM), Red Teaming (Garak/PyRIT/Promptfoo) et EU AI Act.",
+    "accentHue": 315,
+    "totalLessons": 23,
+    "totalQuizQuestions": 340,
+    "totalChecklistItems": 32,
+    "tools": [
+      "aisec-agent-risk-calc",
+      "aisec-aiact-classifier"
+    ],
+    "lessonOrder": [
+      "intro",
+      "roadmap",
+      "m01",
+      "m02",
+      "m03",
+      "m04",
+      "m05",
+      "m06",
+      "m07",
+      "m08",
+      "m09",
+      "m10",
+      "m11",
+      "m12",
+      "m13",
+      "m14",
+      "m15",
+      "m16",
+      "lab-production",
+      "projets",
+      "checklist",
+      "plan",
+      "ressources"
+    ],
+    "parts": [
+      {
+        "title": "Bienvenue",
+        "lessons": [
+          {
+            "id": "intro",
+            "title": "Pourquoi la Sécurité de l'IA",
+            "meta": "Introduction",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Le parcours",
+        "lessons": [
+          {
+            "id": "roadmap",
+            "title": "La roadmap en une image",
+            "meta": "Vue d'ensemble",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Partie 1 · Fondations, Surface d'Attaque & Référentiels",
+        "lessons": [
+          {
+            "id": "m01",
+            "title": "Anatomie Sécurité d'un Système IA",
+            "meta": "Module 01",
+            "quizCount": 20
+          },
+          {
+            "id": "m02",
+            "title": "OWASP LLM Top 10, Agentic & MITRE ATLAS",
+            "meta": "Module 02",
+            "quizCount": 20
+          },
+          {
+            "id": "m03",
+            "title": "Threat Modeling IA : MAESTRO & STRIDE",
+            "meta": "Module 03",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 2 · Attaques Prompts, Alignement & Sorties",
+        "lessons": [
+          {
+            "id": "m04",
+            "title": "Prompt Injection Directe & Indirecte",
+            "meta": "Module 04",
+            "quizCount": 20
+          },
+          {
+            "id": "m05",
+            "title": "Jailbreaking, Multimodal & Multi-Tours",
+            "meta": "Module 05",
+            "quizCount": 20
+          },
+          {
+            "id": "m06",
+            "title": "Fuite Prompt Système, Extraction & PII",
+            "meta": "Module 06",
+            "quizCount": 20
+          },
+          {
+            "id": "m07",
+            "title": "Sorties Non Sécurisées (XSS, SQLi, RCE)",
+            "meta": "Module 07",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 3 · Sécurité RAG, Agents & MCP",
+        "lessons": [
+          {
+            "id": "m08",
+            "title": "Sécurité RAG, ACL & Bases Vectorielles",
+            "meta": "Module 08",
+            "quizCount": 20
+          },
+          {
+            "id": "m09",
+            "title": "Agents IA, Excessive Agency & HITL",
+            "meta": "Module 09 · Outil",
+            "quizCount": 20
+          },
+          {
+            "id": "m10",
+            "title": "Sécurité MCP : Tool Poisoning & Sandbox",
+            "meta": "Module 10",
+            "quizCount": 20
+          },
+          {
+            "id": "m11",
+            "title": "Denial of Wallet, Boucles & Quotas",
+            "meta": "Module 11",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 4 · Supply Chain ML, Données & Confidentialité",
+        "lessons": [
+          {
+            "id": "m12",
+            "title": "Data Poisoning, Backdoors & Adversarial ML",
+            "meta": "Module 12",
+            "quizCount": 20
+          },
+          {
+            "id": "m13",
+            "title": "Supply Chain IA : Pickle RCE, AI-BOM",
+            "meta": "Module 13",
+            "quizCount": 20
+          },
+          {
+            "id": "m14",
+            "title": "Privacy ML, DP & Confidential Computing",
+            "meta": "Module 14",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 5 · Défense, Red Teaming & Gouvernance",
+        "lessons": [
+          {
+            "id": "m15",
+            "title": "Guardrails, MicroVM & Détection SOC IA",
+            "meta": "Module 15",
+            "quizCount": 20
+          },
+          {
+            "id": "m16",
+            "title": "Red Teaming (Garak/PyRIT) & AI Act",
+            "meta": "Module 16 · Outil",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Atelier Pratique Production",
+        "lessons": [
+          {
+            "id": "lab-production",
+            "title": "Lab : Audit & Durcissement Agent RAG + MCP",
+            "meta": "Lab Production",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Aller plus loin",
+        "lessons": [
+          {
+            "id": "projets",
+            "title": "Projets portfolio",
+            "meta": "Pratique",
+            "quizCount": 0
+          },
+          {
+            "id": "checklist",
+            "title": "Checklist AI Security & Red Teamer",
+            "meta": "Bilan",
+            "quizCount": 0
+          },
+          {
+            "id": "plan",
+            "title": "Plan d'apprentissage 12 semaines",
+            "meta": "Planning",
+            "quizCount": 0
+          },
+          {
+            "id": "ressources",
+            "title": "Cheat Sheet OWASP LLM, ATLAS & Outils",
+            "meta": "Mémo",
+            "quizCount": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "appsec-devsecops",
     "sourceFile": "Cours_AppSec_DevSecOps.html",
     "title": "Devenir AppSec & DevSecOps Architect — Manuel de Terrain Sécurité Applicative & Cloud-Native",
@@ -1152,6 +1378,232 @@
     ]
   },
   {
+    "slug": "git-clean-architecture",
+    "sourceFile": "Cours_Git_Clean_Architecture.html",
+    "title": "Git Internals, Clean Architecture & Software Craftsmanship — Manuel d'Ingénierie Logicielle",
+    "shortTitle": "Git & Clean Architecture",
+    "category": "Développement & Algo",
+    "summary": "Git Internals (DAG, Blobs/Trees, Reflog, Bisect, Worktrees), Trunk-Based & ADRs, SOLID, Refactoring Legacy, DDD stratégique/tactique, Architecture Hexagonale, CQRS/Outbox, TDD & métriques DORA.",
+    "accentHue": 148,
+    "totalLessons": 23,
+    "totalQuizQuestions": 340,
+    "totalChecklistItems": 32,
+    "tools": [
+      "craft-arch-advisor",
+      "craft-git-recovery"
+    ],
+    "lessonOrder": [
+      "intro",
+      "roadmap",
+      "m01",
+      "m02",
+      "m03",
+      "m04",
+      "m05",
+      "m06",
+      "m07",
+      "m08",
+      "m09",
+      "m10",
+      "m11",
+      "m12",
+      "m13",
+      "m14",
+      "m15",
+      "m16",
+      "lab-production",
+      "projets",
+      "checklist",
+      "plan",
+      "ressources"
+    ],
+    "parts": [
+      {
+        "title": "Bienvenue",
+        "lessons": [
+          {
+            "id": "intro",
+            "title": "Pourquoi Git & Clean Architecture",
+            "meta": "Introduction",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Le parcours",
+        "lessons": [
+          {
+            "id": "roadmap",
+            "title": "La roadmap en une image",
+            "meta": "Vue d'ensemble",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Partie 1 · Git Internals & Chirurgie de l'Historique",
+        "lessons": [
+          {
+            "id": "m01",
+            "title": "Objets Git (DAG), Blobs, Trees & Packfiles",
+            "meta": "Module 01",
+            "quizCount": 20
+          },
+          {
+            "id": "m02",
+            "title": "Index, Refs, HEAD, Branches & Worktrees",
+            "meta": "Module 02",
+            "quizCount": 20
+          },
+          {
+            "id": "m03",
+            "title": "Merge, Rebase, Autosquash & Rerere",
+            "meta": "Module 03",
+            "quizCount": 20
+          },
+          {
+            "id": "m04",
+            "title": "Sauvetage : Reflog, Bisect & Filter-Repo",
+            "meta": "Module 04",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 2 · Workflows, Code Review & Industrialisation",
+        "lessons": [
+          {
+            "id": "m05",
+            "title": "Trunk-Based Dev, Feature Flags & SemVer",
+            "meta": "Module 05",
+            "quizCount": 20
+          },
+          {
+            "id": "m06",
+            "title": "Code Review, ADRs, Hooks & Quality Gates",
+            "meta": "Module 06",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 3 · SOLID, Couplage & Design Patterns",
+        "lessons": [
+          {
+            "id": "m07",
+            "title": "Cohésion, Couplage, Connascence & SOLID",
+            "meta": "Module 07",
+            "quizCount": 20
+          },
+          {
+            "id": "m08",
+            "title": "Design Patterns Modernes en Pratique",
+            "meta": "Module 08",
+            "quizCount": 20
+          },
+          {
+            "id": "m09",
+            "title": "Refactoring, Code Smells & Code Legacy",
+            "meta": "Module 09",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 4 · DDD & Architectures Découplées",
+        "lessons": [
+          {
+            "id": "m10",
+            "title": "DDD Stratégique & Bounded Contexts",
+            "meta": "Module 10",
+            "quizCount": 20
+          },
+          {
+            "id": "m11",
+            "title": "DDD Tactique : Entités, VO & Agrégats",
+            "meta": "Module 11",
+            "quizCount": 20
+          },
+          {
+            "id": "m12",
+            "title": "Hexagonale, Clean & Onion Architecture",
+            "meta": "Module 12 · Outil",
+            "quizCount": 20
+          },
+          {
+            "id": "m13",
+            "title": "Monolithe Modulaire, CQRS & Événements",
+            "meta": "Module 13",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 5 · Tests, Qualité Durable & Craftsmanship",
+        "lessons": [
+          {
+            "id": "m14",
+            "title": "TDD Classique vs Mockiste & Design",
+            "meta": "Module 14",
+            "quizCount": 20
+          },
+          {
+            "id": "m15",
+            "title": "Testcontainers, Pact & Property Testing",
+            "meta": "Module 15",
+            "quizCount": 20
+          },
+          {
+            "id": "m16",
+            "title": "Dette Technique, DORA & Craftsmanship",
+            "meta": "Module 16 · Outil",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Atelier Pratique Production",
+        "lessons": [
+          {
+            "id": "lab-production",
+            "title": "Lab : Sauvetage Git & Refactoring Hexagonal",
+            "meta": "Lab Production",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Aller plus loin",
+        "lessons": [
+          {
+            "id": "projets",
+            "title": "Projets portfolio",
+            "meta": "Pratique",
+            "quizCount": 0
+          },
+          {
+            "id": "checklist",
+            "title": "Checklist Software Craftsman & Architect",
+            "meta": "Bilan",
+            "quizCount": 0
+          },
+          {
+            "id": "plan",
+            "title": "Plan d'apprentissage 12 semaines",
+            "meta": "Planning",
+            "quizCount": 0
+          },
+          {
+            "id": "ressources",
+            "title": "Cheat Sheet Git, Patterns & Références",
+            "meta": "Mémo",
+            "quizCount": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "grc-iso-ebios",
     "sourceFile": "Cours_GRC_ISO2700x_EBIOS.html",
     "title": "Devenir CISO & Lead GRC Architect — Manuel de Terrain GRC, Famille ISO/IEC 2700x & EBIOS Risk Manager",
@@ -1654,6 +2106,232 @@
             "id": "ressources",
             "title": "Calculateurs (Cluster & HPA) & Cheat Sheet CLI",
             "meta": "Boîte à Outils",
+            "quizCount": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "reseaux-tcpip",
+    "sourceFile": "Cours_Reseaux_TCPIP.html",
+    "title": "Réseaux Informatiques & TCP/IP — De la Couche 1 à BGP, DNS & TLS 1.3",
+    "shortTitle": "Réseaux & TCP/IP",
+    "category": "Cloud & DevOps",
+    "summary": "Modèles OSI/TCP-IP, Ethernet/VLAN/VXLAN, IPv4 CIDR/VLSM, IPv6/NDP, NAT/Conntrack, routage OSPF/IS-IS/BGP/RPKI, TCP/BBR, QUIC/HTTP/3, DNSSEC, TLS 1.3, nftables, tcpdump et eBPF/XDP.",
+    "accentHue": 200,
+    "totalLessons": 23,
+    "totalQuizQuestions": 340,
+    "totalChecklistItems": 32,
+    "tools": [
+      "net-cidr-subnet-calc",
+      "net-latency-bdp-sim"
+    ],
+    "lessonOrder": [
+      "intro",
+      "roadmap",
+      "m01",
+      "m02",
+      "m03",
+      "m04",
+      "m05",
+      "m06",
+      "m07",
+      "m08",
+      "m09",
+      "m10",
+      "m11",
+      "m12",
+      "m13",
+      "m14",
+      "m15",
+      "m16",
+      "lab-production",
+      "projets",
+      "checklist",
+      "plan",
+      "ressources"
+    ],
+    "parts": [
+      {
+        "title": "Bienvenue",
+        "lessons": [
+          {
+            "id": "intro",
+            "title": "Pourquoi les Réseaux & TCP/IP",
+            "meta": "Introduction",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Le parcours",
+        "lessons": [
+          {
+            "id": "roadmap",
+            "title": "La roadmap en une image",
+            "meta": "Vue d'ensemble",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Partie 1 · Fondations, L1/L2 & Commutation",
+        "lessons": [
+          {
+            "id": "m01",
+            "title": "OSI, TCP/IP, Encapsulation & MTU",
+            "meta": "Module 01",
+            "quizCount": 20
+          },
+          {
+            "id": "m02",
+            "title": "Ethernet, MAC, ARP & Spanning Tree",
+            "meta": "Module 02",
+            "quizCount": 20
+          },
+          {
+            "id": "m03",
+            "title": "VLAN 802.1Q, LACP, VXLAN & Overlays",
+            "meta": "Module 03",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 2 · IPv4/IPv6, Sous-Réseaux & NAT",
+        "lessons": [
+          {
+            "id": "m04",
+            "title": "IPv4, CIDR, VLSM & Diagnostic ICMP",
+            "meta": "Module 04 · Outil",
+            "quizCount": 20
+          },
+          {
+            "id": "m05",
+            "title": "IPv6, SLAAC, NDP & Dual-Stack",
+            "meta": "Module 05",
+            "quizCount": 20
+          },
+          {
+            "id": "m06",
+            "title": "NAT, PAT, CGNAT, Conntrack & STUN",
+            "meta": "Module 06",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 3 · Routage Dynamique & Internet",
+        "lessons": [
+          {
+            "id": "m07",
+            "title": "Routage Statique, LPM, ECMP & VRF",
+            "meta": "Module 07",
+            "quizCount": 20
+          },
+          {
+            "id": "m08",
+            "title": "IGP : OSPF, IS-IS & Convergence BFD",
+            "meta": "Module 08",
+            "quizCount": 20
+          },
+          {
+            "id": "m09",
+            "title": "BGP-4, AS, RPKI & Anycast Global",
+            "meta": "Module 09",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 4 · Transport, DNS & TLS 1.3",
+        "lessons": [
+          {
+            "id": "m10",
+            "title": "TCP : Handshake, Fenêtre & BBR",
+            "meta": "Module 10",
+            "quizCount": 20
+          },
+          {
+            "id": "m11",
+            "title": "UDP, QUIC & HTTP/3 Sans HOL",
+            "meta": "Module 11",
+            "quizCount": 20
+          },
+          {
+            "id": "m12",
+            "title": "DNS, DNSSEC, DoH/DoT & Résilience",
+            "meta": "Module 12",
+            "quizCount": 20
+          },
+          {
+            "id": "m13",
+            "title": "HTTP/2, TLS 1.3, mTLS & Proxies",
+            "meta": "Module 13 · Outil",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 5 · Sécurité, Capture & Réseaux Cloud",
+        "lessons": [
+          {
+            "id": "m14",
+            "title": "Pare-feu nftables, WireGuard & Zero Trust",
+            "meta": "Module 14",
+            "quizCount": 20
+          },
+          {
+            "id": "m15",
+            "title": "Capture tcpdump, BPF & Wireshark",
+            "meta": "Module 15",
+            "quizCount": 20
+          },
+          {
+            "id": "m16",
+            "title": "Réseau Linux, Load Balancing & eBPF/XDP",
+            "meta": "Module 16",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Atelier Pratique Production",
+        "lessons": [
+          {
+            "id": "lab-production",
+            "title": "Lab : Topologie Routée & 3 Pannes",
+            "meta": "Lab Production",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Aller plus loin",
+        "lessons": [
+          {
+            "id": "projets",
+            "title": "Projets portfolio",
+            "meta": "Pratique",
+            "quizCount": 0
+          },
+          {
+            "id": "checklist",
+            "title": "Checklist Ingénieur Réseau & SRE",
+            "meta": "Bilan",
+            "quizCount": 0
+          },
+          {
+            "id": "plan",
+            "title": "Plan d'apprentissage 12 semaines",
+            "meta": "Planning",
+            "quizCount": 0
+          },
+          {
+            "id": "ressources",
+            "title": "Cheat Sheet Réseau & RFCs",
+            "meta": "Mémo",
             "quizCount": 0
           }
         ]
