@@ -7,6 +7,7 @@ import { GrcEbiosRmCalculator, GrcIsoAuditCalculator } from "./GrcCalculators";
 import { K8sCheatSheetWidget, K8sClusterSizingCalculator, K8sHpaSimulator } from "./KubernetesTools";
 import { DsBigOComparator, DsStructureAdvisor } from "./DataStructuresTools";
 import { VulnCvssV4Comparator, VulnEpssSsvcPrioritizer } from "./VulnScoringTools";
+import { LinuxChmodUmaskCalculator, LinuxPerfUseDiagnoser } from "./LinuxSystemTools";
 
 export function CourseToolRenderer({ toolId }: { toolId: string }) {
   switch (toolId) {
@@ -36,6 +37,10 @@ export function CourseToolRenderer({ toolId }: { toolId: string }) {
       return <VulnCvssV4Comparator />;
     case "vuln-epss-ssvc-prioritizer":
       return <VulnEpssSsvcPrioritizer />;
+    case "linux-chmod-umask-calc":
+      return <LinuxChmodUmaskCalculator />;
+    case "linux-perf-use-diagnoser":
+      return <LinuxPerfUseDiagnoser />;
     default:
       return null;
   }

@@ -2119,6 +2119,232 @@
     ]
   },
   {
+    "slug": "systemes-linux",
+    "sourceFile": "Cours_Systemes_Linux.html",
+    "title": "Systèmes d'Exploitation & Commandes Linux — Manuel d'Ingénierie Système",
+    "shortTitle": "Systèmes & Commandes Linux",
+    "category": "Cloud & DevOps",
+    "summary": "Architecture noyau, processus/EEVDF, mémoire virtuelle, VFS/inodes, commandes Linux, pipelines awk/jq, Bash strict, systemd, réseau nftables, cgroups v2 et diagnostic USE.",
+    "accentHue": 38,
+    "totalLessons": 23,
+    "totalQuizQuestions": 340,
+    "totalChecklistItems": 32,
+    "tools": [
+      "linux-chmod-umask-calc",
+      "linux-perf-use-diagnoser"
+    ],
+    "lessonOrder": [
+      "intro",
+      "roadmap",
+      "m01",
+      "m02",
+      "m03",
+      "m04",
+      "m05",
+      "m06",
+      "m07",
+      "m08",
+      "m09",
+      "m10",
+      "m11",
+      "m12",
+      "m13",
+      "m14",
+      "m15",
+      "m16",
+      "lab-production",
+      "projets",
+      "checklist",
+      "plan",
+      "ressources"
+    ],
+    "parts": [
+      {
+        "title": "Bienvenue",
+        "lessons": [
+          {
+            "id": "intro",
+            "title": "Pourquoi les OS & Linux",
+            "meta": "Introduction",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Le parcours",
+        "lessons": [
+          {
+            "id": "roadmap",
+            "title": "La roadmap en une image",
+            "meta": "Vue d'ensemble",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Partie 1 · Fondations des Systèmes d'Exploitation",
+        "lessons": [
+          {
+            "id": "m01",
+            "title": "Architecture OS, Rings & Syscalls",
+            "meta": "Module 01",
+            "quizCount": 20
+          },
+          {
+            "id": "m02",
+            "title": "Processus, Threads, EEVDF & Signaux",
+            "meta": "Module 02",
+            "quizCount": 20
+          },
+          {
+            "id": "m03",
+            "title": "Mémoire Virtuelle, TLB, Page Cache & OOM",
+            "meta": "Module 03",
+            "quizCount": 20
+          },
+          {
+            "id": "m04",
+            "title": "Concurrence, Verrous, Deadlocks & IPC",
+            "meta": "Module 04",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 2 · Fichiers, Arborescence & Permissions",
+        "lessons": [
+          {
+            "id": "m05",
+            "title": "VFS, Inodes, FS & /proc, /sys",
+            "meta": "Module 05",
+            "quizCount": 20
+          },
+          {
+            "id": "m06",
+            "title": "Manipulation, find, tar, zstd & rsync",
+            "meta": "Module 06",
+            "quizCount": 20
+          },
+          {
+            "id": "m07",
+            "title": "Permissions, SUID/SGID, ACL & Capabilities",
+            "meta": "Module 07 · Outil",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 3 · Shell, Pipelines Texte & Scripting Bash",
+        "lessons": [
+          {
+            "id": "m08",
+            "title": "Shell, FD 0/1/2, Redirections & Pipes",
+            "meta": "Module 08",
+            "quizCount": 20
+          },
+          {
+            "id": "m09",
+            "title": "grep, sed, awk, jq, sort & uniq",
+            "meta": "Module 09",
+            "quizCount": 20
+          },
+          {
+            "id": "m10",
+            "title": "Scripting Bash Robuste de Production",
+            "meta": "Module 10",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 4 · Administration, Stockage & Réseau",
+        "lessons": [
+          {
+            "id": "m11",
+            "title": "systemd, Units, Timers & journalctl",
+            "meta": "Module 11",
+            "quizCount": 20
+          },
+          {
+            "id": "m12",
+            "title": "Disques, LVM, RAID, LUKS, fstab & Paquets",
+            "meta": "Module 12",
+            "quizCount": 20
+          },
+          {
+            "id": "m13",
+            "title": "Réseau iproute2, ss, tcpdump, nftables & SSH",
+            "meta": "Module 13",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 5 · Conteneurs, Performance & Sécurité",
+        "lessons": [
+          {
+            "id": "m14",
+            "title": "Namespaces, cgroups v2 & OverlayFS",
+            "meta": "Module 14",
+            "quizCount": 20
+          },
+          {
+            "id": "m15",
+            "title": "Performance USE, strace, perf & eBPF",
+            "meta": "Module 15 · Outil",
+            "quizCount": 20
+          },
+          {
+            "id": "m16",
+            "title": "Hardening sysctl, SELinux, AppArmor & auditd",
+            "meta": "Module 16",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Atelier Pratique Production",
+        "lessons": [
+          {
+            "id": "lab-production",
+            "title": "Lab : Backup Bash, systemd & 3 Pannes",
+            "meta": "Lab Production",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Aller plus loin",
+        "lessons": [
+          {
+            "id": "projets",
+            "title": "Projets portfolio",
+            "meta": "Pratique",
+            "quizCount": 0
+          },
+          {
+            "id": "checklist",
+            "title": "Checklist Ingénieur Linux & SRE",
+            "meta": "Bilan",
+            "quizCount": 0
+          },
+          {
+            "id": "plan",
+            "title": "Plan d'apprentissage 12 semaines",
+            "meta": "Planning",
+            "quizCount": 0
+          },
+          {
+            "id": "ressources",
+            "title": "Cheat Sheet Commandes & Références",
+            "meta": "Mémo",
+            "quizCount": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "terraform",
     "sourceFile": "Cours_Terraform.html",
     "title": "Devenir Cloud Platform Engineer — Manuel de Terrain Terraform & OpenTofu",

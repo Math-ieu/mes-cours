@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-ETL idempotent extrayant les 10 cours HTML (/home/mathieu/Projets/MES-COURS/Cours_*.html)
+ETL idempotent extrayant les 11 cours HTML (/home/mathieu/Projets/MES-COURS/Cours_*.html)
 vers des fichiers JSON typés dans platform/src/data/ et un index de recherche global
 dans platform/public/data/search-index.json.
 """
@@ -94,6 +94,14 @@ COURSE_SPECS = [
         "category": "Développement & Algo",
         "summary": "Complexité Big-O, tableaux, listes chaînées, piles, files, tables de hachage, arbres, tas binaires et graphes en Python.",
         "accentHue": 162,
+    },
+    {
+        "slug": "systemes-linux",
+        "file": "Cours_Systemes_Linux.html",
+        "shortTitle": "Systèmes & Commandes Linux",
+        "category": "Cloud & DevOps",
+        "summary": "Architecture noyau, processus/EEVDF, mémoire virtuelle, VFS/inodes, commandes Linux, pipelines awk/jq, Bash strict, systemd, réseau nftables, cgroups v2 et diagnostic USE.",
+        "accentHue": 38,
     },
     {
         "slug": "terraform",
@@ -278,6 +286,10 @@ def detect_tool_id(node: Node) -> Optional[str]:
         return "vuln-cvss-v4-comparator"
     if "ssvc-exp" in inner_ids:
         return "vuln-epss-ssvc-prioritizer"
+    if "perm-special" in inner_ids:
+        return "linux-chmod-umask-calc"
+    if "use-load" in inner_ids:
+        return "linux-perf-use-diagnoser"
     return None
 
 

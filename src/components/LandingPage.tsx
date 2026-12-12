@@ -44,9 +44,9 @@ const DISCIPLINES = [
   {
     icon: Layers,
     name: "Cloud & DevOps",
-    courses: "Kubernetes · Terraform & OpenTofu",
+    courses: "Kubernetes · Systèmes & Commandes Linux · Terraform & OpenTofu",
     details:
-      "Orchestration de clusters, réseau CNI et Gateway API, sécurité CKS, GitOps ArgoCD, gestion du state IaC, modules réutilisables et FinOps multi-cloud.",
+      "Architecture OS & noyau Linux, ligne de commande avancée, Bash, systemd, réseau nftables, orchestration de clusters Kubernetes, sécurité CKS, GitOps ArgoCD, Terraform IaC et FinOps multi-cloud.",
     image: "/images/courses/kubernetes.jpg",
   },
   {
@@ -133,7 +133,7 @@ export function LandingPage({ stats }: LandingPageProps) {
                   />
                   <div className="home-showcase-caption">
                     <span>IA &amp; Cloud</span>
-                    <span className="mono-num">3 parcours</span>
+                    <span className="mono-num">4 parcours</span>
                   </div>
                 </div>
                 <div className="home-showcase-mini">
