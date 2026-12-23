@@ -721,6 +721,7 @@ code:not(pre code) {
   display: grid;
   grid-template-columns: var(--sidebar-width) minmax(0, 1fr);
   min-height: calc(100vh - var(--masthead-h));
+  transition: grid-template-columns 0.2s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .reader-sidebar {
@@ -728,6 +729,7 @@ code:not(pre code) {
   top: var(--masthead-h);
   height: calc(100vh - var(--masthead-h));
   overflow-y: auto;
+  overflow-x: hidden;
   background: var(--color-paper-2);
   border-right: var(--rule-hair) solid var(--color-rule);
   display: flex;
@@ -738,6 +740,55 @@ code:not(pre code) {
   padding: var(--space-4) var(--space-4) var(--space-3);
   border-bottom: var(--rule-bar) solid var(--color-rule-2);
   background: var(--color-paper-2);
+}
+
+.sidebar-head-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.sidebar-head-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  flex-shrink: 0;
+}
+
+.sidebar-collapse-btn {
+  display: inline-flex;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+@media (min-width: 961px) {
+  .reader-layout.sidebar-collapsed {
+    grid-template-columns: var(--sidebar-collapsed-width) minmax(0, 1fr);
+  }
+  .reader-layout.sidebar-collapsed .reader-sidebar {
+    overflow: hidden;
+  }
+  .reader-layout.sidebar-collapsed .sidebar-head {
+    padding: var(--space-3) 0;
+    border-bottom: none;
+    display: flex;
+    justify-content: center;
+  }
+  .reader-layout.sidebar-collapsed .sidebar-head-row {
+    justify-content: center;
+  }
+  .reader-layout.sidebar-collapsed .sidebar-course-title,
+  .reader-layout.sidebar-collapsed .sidebar-prog-row,
+  .reader-layout.sidebar-collapsed .progress-track,
+  .reader-layout.sidebar-collapsed .outline-list {
+    display: none;
+  }
+  .reader-layout.sidebar-collapsed .reader-sheet {
+    max-width: 1400px;
+  }
 }
 
 .sidebar-course-title {
@@ -839,6 +890,9 @@ code:not(pre code) {
 }
 
 @media (max-width: 960px) {
+  .sidebar-collapse-btn {
+    display: none;
+  }
   .reader-layout {
     grid-template-columns: 1fr;
   }
@@ -879,6 +933,7 @@ code:not(pre code) {
   border-right: var(--rule-hair) solid var(--color-rule);
   border-bottom: var(--rule-hair) solid var(--color-rule);
   padding: var(--space-6) var(--space-6);
+  transition: max-width 0.2s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 @media (max-width: 680px) {

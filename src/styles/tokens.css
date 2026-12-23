@@ -65,6 +65,7 @@
   --measure-reading: 100%;
   --maxw-app: 1320px;
   --sidebar-width: 304px;
+  --sidebar-collapsed-width: 48px;
   --masthead-h: 56px;
 
   /* Legacy SVG & Extracted Lesson Token Bridge (resolved exclusively via tokens) */

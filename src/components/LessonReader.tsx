@@ -25,10 +25,33 @@ export function LessonReader({ course, lesson }: LessonReaderProps) {
   );
 }
 
+const SIDEBAR_COLLAPSED_KEY = "mes_cours:sidebar_collapsed";
+
 function LessonReaderInner({ course, lesson }: LessonReaderProps) {
   const router = useRouter();
   const { isLessonDone, toggleLessonDone, recordVisit } = useProgress();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
+
+  useEffect(() => {
+    try {
+      setSidebarCollapsed(localStorage.getItem(SIDEBAR_COLLAPSED_KEY) === "1");
+    } catch {
+      // Ignore storage errors
+    }
+  }, []);
+
+  const handleToggleSidebarCollapse = () => {
+    setSidebarCollapsed((prev) => {
+      const next = !prev;
+      try {
+        localStorage.setItem(SIDEBAR_COLLAPSED_KEY, next ? "1" : "0");
+      } catch {
+        // Ignore storage errors
+      }
+      return next;
+    });
+  };
 
   const idx = course.lessonOrder.indexOf(lesson.id);
   const prevId = idx > 0 ? course.lessonOrder[idx - 1] : null;
@@ -72,10 +95,16 @@ function LessonReaderInner({ course, lesson }: LessonReaderProps) {
       menuOpen={mobileMenuOpen}
       onToggleMenu={() => setMobileMenuOpen((prev) => !prev)}
     >
-      <div className={`reader-layout${mobileMenuOpen ? " nav-open" : ""}`}>
+      <div
+        className={`reader-layout${mobileMenuOpen ? " nav-open" : ""}${
+          sidebarCollapsed ? " sidebar-collapsed" : ""
+        }`}
+      >
         <CourseSidebar
           course={course}
           currentLessonId={lesson.id}
+          collapsed={sidebarCollapsed}
+          onToggleCollapse={handleToggleSidebarCollapse}
           onCloseMobile={() => setMobileMenuOpen(false)}
         />
         <div
