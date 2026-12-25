@@ -234,7 +234,7 @@
     "summary": "Workflows vs Agents, boucles ReAct/Plan-and-Execute, Structured Outputs, protocole MCP (JSON-RPC, Tools/Resources, Streamable HTTP), design ACI, Context Engineering & Prompt Caching, mémoire multi-niveaux, Agentic RAG, Multi-Agents/A2A, Exécution Durable, Evals pass^k, OTel GenAI et FinOps.",
     "accentHue": 272,
     "totalLessons": 23,
-    "totalQuizQuestions": 170,
+    "totalQuizQuestions": 340,
     "totalChecklistItems": 32,
     "tools": [
       "agent-arch-selector",
@@ -295,19 +295,19 @@
             "id": "m01",
             "title": "Workflows vs Agents Autonomes",
             "meta": "Module 01",
-            "quizCount": 10
+            "quizCount": 20
           },
           {
             "id": "m02",
             "title": "ReAct, Plan-and-Execute & Reflection",
             "meta": "Module 02",
-            "quizCount": 10
+            "quizCount": 20
           },
           {
             "id": "m03",
             "title": "Tool Calling, JSON Schema & Idempotence",
             "meta": "Module 03",
-            "quizCount": 10
+            "quizCount": 20
           }
         ]
       },
@@ -318,19 +318,19 @@
             "id": "m04",
             "title": "Architecture MCP, JSON-RPC & Transports",
             "meta": "Module 04",
-            "quizCount": 10
+            "quizCount": 20
           },
           {
             "id": "m05",
             "title": "Serveur MCP Production : Tools & Resources",
             "meta": "Module 05",
-            "quizCount": 10
+            "quizCount": 20
           },
           {
             "id": "m06",
             "title": "Design d'Outils Agent (ACI)",
             "meta": "Module 06",
-            "quizCount": 10
+            "quizCount": 20
           }
         ]
       },
@@ -341,19 +341,19 @@
             "id": "m07",
             "title": "Context Engineering, Compaction & Cache",
             "meta": "Module 07",
-            "quizCount": 10
+            "quizCount": 20
           },
           {
             "id": "m08",
             "title": "Mémoire Épisodique, Sémantique & Graphes",
             "meta": "Module 08",
-            "quizCount": 10
+            "quizCount": 20
           },
           {
             "id": "m09",
             "title": "Agentic RAG : HyDE, Rerank, Self-RAG/CRAG",
             "meta": "Module 09",
-            "quizCount": 10
+            "quizCount": 20
           }
         ]
       },
@@ -364,19 +364,19 @@
             "id": "m10",
             "title": "Multi-Agents, Superviseur, Handoffs & A2A",
             "meta": "Module 10",
-            "quizCount": 10
+            "quizCount": 20
           },
           {
             "id": "m11",
             "title": "Exécution Durable, Checkpoints & HITL",
             "meta": "Module 11 · Outil",
-            "quizCount": 10
+            "quizCount": 20
           },
           {
             "id": "m12",
             "title": "Agents de Code, Computer Use & MicroVMs",
             "meta": "Module 12",
-            "quizCount": 10
+            "quizCount": 20
           }
         ]
       },
@@ -387,25 +387,25 @@
             "id": "m13",
             "title": "Evals d'Agents : Trajectoire & pass^k",
             "meta": "Module 13",
-            "quizCount": 10
+            "quizCount": 20
           },
           {
             "id": "m14",
             "title": "Tracing OTel GenAI & Replay Déterministe",
             "meta": "Module 14",
-            "quizCount": 10
+            "quizCount": 20
           },
           {
             "id": "m15",
             "title": "Latence, Routage de Modèles & FinOps",
             "meta": "Module 15 · Outil",
-            "quizCount": 10
+            "quizCount": 20
           },
           {
             "id": "m16",
             "title": "Production, Fallbacks, Canary & Kill Switch",
             "meta": "Module 16",
-            "quizCount": 10
+            "quizCount": 20
           }
         ]
       },
@@ -416,7 +416,7 @@
             "id": "lab-production",
             "title": "Lab : Agent Ops + Serveur MCP & 3 Pannes",
             "meta": "Lab Production",
-            "quizCount": 10
+            "quizCount": 20
           }
         ]
       },
@@ -2573,7 +2573,7 @@
     "summary": "Philosophie SRE, SLI/SLO/Error Budgets, OpenTelemetry & Collector (Tail Sampling), Prometheus/PromQL, Mimir/Thanos, Loki/LogQL, Tempo, profilage continu eBPF, alerting Multi-Window Burn Rate, Chaos Engineering, post-mortems blameless et FinOps.",
     "accentHue": 28,
     "totalLessons": 23,
-    "totalQuizQuestions": 170,
+    "totalQuizQuestions": 340,
     "totalChecklistItems": 32,
     "tools": [
       "sre-alert-mwmbr-sim",
@@ -2634,19 +2634,19 @@
             "id": "m01",
             "title": "Philosophie SRE, Toil & Fiabilité",
             "meta": "Module 01",
-            "quizCount": 10
+            "quizCount": 20
           },
           {
             "id": "m02",
             "title": "SLI, SLO, SLA & Error Budgets",
             "meta": "Module 02 · Outil",
-            "quizCount": 10
+            "quizCount": 20
           },
           {
             "id": "m03",
             "title": "Métriques, Logs, Traces & Profilage",
             "meta": "Module 03",
-            "quizCount": 10
+            "quizCount": 20
           }
         ]
       },
@@ -2657,13 +2657,13 @@
             "id": "m04",
             "title": "OpenTelemetry SDK, W3C Trace & OTLP",
             "meta": "Module 04",
-            "quizCount": 10
+            "quizCount": 20
           },
           {
             "id": "m05",
             "title": "OTel Collector, Tail Sampling & Sizing",
             "meta": "Module 05",
-            "quizCount": 10
+            "quizCount": 20
           }
         ]
       },
@@ -2674,37 +2674,37 @@
             "id": "m06",
             "title": "Prometheus, TSDB, Histograms & Cardinalité",
             "meta": "Module 06",
-            "quizCount": 10
+            "quizCount": 20
           },
           {
             "id": "m07",
             "title": "PromQL, RED / USE & Golden Signals",
             "meta": "Module 07",
-            "quizCount": 10
+            "quizCount": 20
           },
           {
             "id": "m08",
             "title": "Scale : Mimir, Thanos & VictoriaMetrics",
             "meta": "Module 08",
-            "quizCount": 10
+            "quizCount": 20
           },
           {
             "id": "m09",
             "title": "Logs Structurés, Loki (LogQL) & Corrélation",
             "meta": "Module 09",
-            "quizCount": 10
+            "quizCount": 20
           },
           {
             "id": "m10",
             "title": "Tracing Tempo/Jaeger & Profilage eBPF",
             "meta": "Module 10",
-            "quizCount": 10
+            "quizCount": 20
           },
           {
             "id": "m11",
             "title": "Grafana & Alerting Multi-Window Burn Rate",
             "meta": "Module 11 · Outil",
-            "quizCount": 10
+            "quizCount": 20
           }
         ]
       },
@@ -2715,19 +2715,19 @@
             "id": "m12",
             "title": "Timeouts, Backoff+Jitter, Circuit Breakers",
             "meta": "Module 12",
-            "quizCount": 10
+            "quizCount": 20
           },
           {
             "id": "m13",
             "title": "Capacity Planning, k6 & Canary Rollouts",
             "meta": "Module 13",
-            "quizCount": 10
+            "quizCount": 20
           },
           {
             "id": "m14",
             "title": "Chaos Engineering, GameDays & Injection",
             "meta": "Module 14",
-            "quizCount": 10
+            "quizCount": 20
           }
         ]
       },
@@ -2738,13 +2738,13 @@
             "id": "m15",
             "title": "Gestion d'Incident, Astreinte & Post-Mortems",
             "meta": "Module 15",
-            "quizCount": 10
+            "quizCount": 20
           },
           {
             "id": "m16",
             "title": "FinOps Observabilité & Gouvernance SLO",
             "meta": "Module 16",
-            "quizCount": 10
+            "quizCount": 20
           }
         ]
       },
@@ -2755,7 +2755,7 @@
             "id": "lab-production",
             "title": "Lab : Stack OTel/Grafana & 3 Incidents",
             "meta": "Lab Production",
-            "quizCount": 10
+            "quizCount": 20
           }
         ]
       },
