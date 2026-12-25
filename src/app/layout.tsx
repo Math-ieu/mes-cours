@@ -31,7 +31,7 @@ const plexMono = IBM_Plex_Mono({
 export const metadata: Metadata = {
   title: "Mes Cours : Plateforme d'apprentissage",
   description:
-    "Plateforme unifiée regroupant dix-sept cours complets avec quiz interactifs, schémas techniques, formules mathématiques et simulateurs.",
+    "Plateforme unifiée regroupant dix-huit cours complets avec quiz interactifs, schémas techniques, formules mathématiques et simulateurs.",
 };
 
 const THEME_INIT_SCRIPT = `(function(){try{var m=localStorage.getItem('mes_cours:mode');document.documentElement.dataset.mode=(m==='dark'||m==='light')?m:'light';}catch(e){document.documentElement.dataset.mode='light';}})();`;

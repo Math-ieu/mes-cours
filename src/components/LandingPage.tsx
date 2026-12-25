@@ -44,9 +44,9 @@ const DISCIPLINES = [
   {
     icon: Layers,
     name: "Cloud & DevOps",
-    courses: "Kubernetes · Observabilité & SRE · Réseaux & TCP/IP · Systèmes & Commandes Linux · Terraform & OpenTofu",
+    courses: "Kubernetes · Observabilité & SRE · Réseaux & TCP/IP · Réseaux & Télécoms (Wi-Fi/4G/5G) · Systèmes & Commandes Linux · Terraform & OpenTofu",
     details:
-      "Observabilité & SRE (SLI/SLO, Error Budgets, OpenTelemetry, Prometheus/PromQL, Loki, Tempo, Chaos Engineering), Réseaux TCP/IP/BGP/TLS 1.3, Linux, Kubernetes CKS, GitOps ArgoCD et Terraform IaC.",
+      "Télécoms sans fil (Wi-Fi 6/6E/7, 4G LTE/EPC, 5G NR/5GC, MIMO, Slicing), Réseaux TCP/IP/BGP/TLS 1.3, Observabilité & SRE (OTel, PromQL, Chaos), Linux, Kubernetes CKS et Terraform IaC.",
     image: "/images/courses/kubernetes.jpg",
   },
   {

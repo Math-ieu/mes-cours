@@ -14,6 +14,7 @@ import { CraftArchitectureAdvisor, CraftGitRecoveryAssistant } from "./CraftArch
 import { AdAttackAuditor, AdTieringValidator } from "./ActiveDirectoryTools";
 import { SreAlertBurnRateConfigurator, SreSloBudgetCalculator } from "./SreObservabilityTools";
 import { AgentArchitectureSelector, AgentFinopsCalculator } from "./AgenticMcpTools";
+import { TelecomLinkBudgetCalculator, TelecomThroughputCalculator } from "./TelecomRadioTools";
 
 export function CourseToolRenderer({ toolId }: { toolId: string }) {
   switch (toolId) {
@@ -71,6 +72,10 @@ export function CourseToolRenderer({ toolId }: { toolId: string }) {
       return <AgentArchitectureSelector />;
     case "agent-finops-calc":
       return <AgentFinopsCalculator />;
+    case "telecom-throughput-calc":
+      return <TelecomThroughputCalculator />;
+    case "telecom-link-budget-calc":
+      return <TelecomLinkBudgetCalculator />;
     default:
       return null;
   }

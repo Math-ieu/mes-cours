@@ -3017,6 +3017,232 @@
     ]
   },
   {
+    "slug": "reseaux-telecom-wifi-4g-5g",
+    "sourceFile": "native-json:reseaux-telecom-wifi-4g-5g",
+    "title": "Réseaux & Télécommunications : Wi-Fi, 4G LTE, 5G & Infrastructures Radio — Manuel Illustré",
+    "shortTitle": "Réseaux & Télécoms (Wi-Fi/4G/5G)",
+    "category": "Cloud & DevOps",
+    "summary": "Physique radio & propagation (FSPL, Fresnel, MIMO/Beamforming), OFDM/OFDMA/QAM, normes Wi-Fi 4/5/6/6E/7 (MLO, CSMA/CA, 802.11k/v/r, WPA3-SAE/EAP-TLS), 4G LTE/EPC (RRC, NAS, GTP, VoLTE/IMS, Handover), 5G NR/5GC SBA (CU/DU/RU, Open RAN, Slicing, MEC, URLLC), sécurité 5G-AKA/SUCI/SEPP et convergence Wi-Fi/5G.",
+    "accentHue": 185,
+    "totalLessons": 23,
+    "totalQuizQuestions": 340,
+    "totalChecklistItems": 32,
+    "tools": [
+      "telecom-link-budget-calc",
+      "telecom-throughput-calc"
+    ],
+    "lessonOrder": [
+      "intro",
+      "roadmap",
+      "m01",
+      "m02",
+      "m03",
+      "m04",
+      "m05",
+      "m06",
+      "m07",
+      "m08",
+      "m09",
+      "m10",
+      "m11",
+      "m12",
+      "m13",
+      "m14",
+      "m15",
+      "m16",
+      "lab-production",
+      "projets",
+      "checklist",
+      "plan",
+      "ressources"
+    ],
+    "parts": [
+      {
+        "title": "Bienvenue",
+        "lessons": [
+          {
+            "id": "intro",
+            "title": "Pourquoi les Réseaux Sans Fil & Télécoms",
+            "meta": "Introduction",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Le parcours",
+        "lessons": [
+          {
+            "id": "roadmap",
+            "title": "La roadmap visuelle en une image",
+            "meta": "Vue d'ensemble",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Partie 1 · Physique Radio, Spectre & Modulations",
+        "lessons": [
+          {
+            "id": "m01",
+            "title": "Ondes EM, Spectre, Bandes & Propagation",
+            "meta": "Module 01 · 2 SVG",
+            "quizCount": 20
+          },
+          {
+            "id": "m02",
+            "title": "Modulations QAM, OFDM/OFDMA & Codage Canal",
+            "meta": "Module 02 · 2 SVG",
+            "quizCount": 20
+          },
+          {
+            "id": "m03",
+            "title": "Antennes, MIMO, Beamforming & FDD/TDD",
+            "meta": "Module 03 · 2 SVG",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 2 · Réseaux Wi-Fi (IEEE 802.11a → Wi-Fi 7)",
+        "lessons": [
+          {
+            "id": "m04",
+            "title": "Évolution 802.11 : Wi-Fi 4/5/6/6E & Wi-Fi 7",
+            "meta": "Module 04 · 2 SVG",
+            "quizCount": 20
+          },
+          {
+            "id": "m05",
+            "title": "MAC 802.11 : CSMA/CA, RTS/CTS & Trames",
+            "meta": "Module 05 · 2 SVG",
+            "quizCount": 20
+          },
+          {
+            "id": "m06",
+            "title": "Wi-Fi Entreprise, CAPWAP & Roaming k/v/r",
+            "meta": "Module 06 · 2 SVG",
+            "quizCount": 20
+          },
+          {
+            "id": "m07",
+            "title": "Sécurité Wi-Fi : WPA2, WPA3-SAE & 802.1X",
+            "meta": "Module 07 · 2 SVG",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 3 · Réseaux Mobiles 4G LTE & Cœur EPC",
+        "lessons": [
+          {
+            "id": "m08",
+            "title": "Architecture 4G LTE, eNodeB & Cœur EPC",
+            "meta": "Module 08 · 2 SVG",
+            "quizCount": 20
+          },
+          {
+            "id": "m09",
+            "title": "Protocoles LTE : RRC, NAS, GTP & Attach",
+            "meta": "Module 09 · 2 SVG",
+            "quizCount": 20
+          },
+          {
+            "id": "m10",
+            "title": "VoLTE, IMS, SIP, QoS QCI & Handover X2/S1",
+            "meta": "Module 10 · 2 SVG",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 4 · Architecture 5G NR, Cœur 5GC & Cloudification",
+        "lessons": [
+          {
+            "id": "m11",
+            "title": "5G NSA vs SA, CU/DU/RU & Open RAN",
+            "meta": "Module 11 · 2 SVG",
+            "quizCount": 20
+          },
+          {
+            "id": "m12",
+            "title": "5G NR : Numérologie, BWP, TDD & DSS",
+            "meta": "Module 12 · Outil",
+            "quizCount": 20
+          },
+          {
+            "id": "m13",
+            "title": "Cœur 5GC SBA : AMF, SMF, UPF & PFCP",
+            "meta": "Module 13 · 2 SVG",
+            "quizCount": 20
+          },
+          {
+            "id": "m14",
+            "title": "Network Slicing, MEC, URLLC & VoNR",
+            "meta": "Module 14 · 2 SVG",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 5 · Sécurité Télécom, Planning RF & Convergence",
+        "lessons": [
+          {
+            "id": "m15",
+            "title": "Sécurité 4G/5G : USIM, 5G-AKA, SUCI & SEPP",
+            "meta": "Module 15 · 2 SVG",
+            "quizCount": 20
+          },
+          {
+            "id": "m16",
+            "title": "Planning RF, FSPL & Convergence Wi-Fi/5G",
+            "meta": "Module 16 · Outil",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Atelier Pratique Production",
+        "lessons": [
+          {
+            "id": "lab-production",
+            "title": "Lab : Campus Wi-Fi 7 + 5G SA & 3 Pannes",
+            "meta": "Lab Production",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Aller plus loin",
+        "lessons": [
+          {
+            "id": "projets",
+            "title": "Projets portfolio",
+            "meta": "Pratique",
+            "quizCount": 0
+          },
+          {
+            "id": "checklist",
+            "title": "Checklist Ingénieur Réseaux & Télécoms",
+            "meta": "Bilan",
+            "quizCount": 0
+          },
+          {
+            "id": "plan",
+            "title": "Plan d'apprentissage 12 semaines",
+            "meta": "Planning",
+            "quizCount": 0
+          },
+          {
+            "id": "ressources",
+            "title": "Cheat Sheet Bandes, Interfaces & 3GPP/IEEE",
+            "meta": "Mémo",
+            "quizCount": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "soc-blue-team",
     "sourceFile": "Cours_SOC_Blue_Team.html",
     "title": "Analyste SOC & Blue Team — Manuel de Terrain",
