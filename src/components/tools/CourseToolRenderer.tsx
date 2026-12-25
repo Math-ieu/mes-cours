@@ -11,6 +11,9 @@ import { LinuxChmodUmaskCalculator, LinuxPerfUseDiagnoser } from "./LinuxSystemT
 import { NetworkCidrCalculator, NetworkLatencyBdpSimulator } from "./NetworkTools";
 import { AiSecAgentRiskCalculator, AiSecAiActClassifier } from "./AiSecurityTools";
 import { CraftArchitectureAdvisor, CraftGitRecoveryAssistant } from "./CraftArchitectureTools";
+import { AdAttackAuditor, AdTieringValidator } from "./ActiveDirectoryTools";
+import { SreAlertBurnRateConfigurator, SreSloBudgetCalculator } from "./SreObservabilityTools";
+import { AgentArchitectureSelector, AgentFinopsCalculator } from "./AgenticMcpTools";
 
 export function CourseToolRenderer({ toolId }: { toolId: string }) {
   switch (toolId) {
@@ -56,6 +59,18 @@ export function CourseToolRenderer({ toolId }: { toolId: string }) {
       return <CraftArchitectureAdvisor />;
     case "craft-git-recovery":
       return <CraftGitRecoveryAssistant />;
+    case "ad-attack-auditor":
+      return <AdAttackAuditor />;
+    case "ad-tiering-validator":
+      return <AdTieringValidator />;
+    case "sre-slo-budget-calc":
+      return <SreSloBudgetCalculator />;
+    case "sre-alert-mwmbr-sim":
+      return <SreAlertBurnRateConfigurator />;
+    case "agent-arch-selector":
+      return <AgentArchitectureSelector />;
+    case "agent-finops-calc":
+      return <AgentFinopsCalculator />;
     default:
       return null;
   }

@@ -1,5 +1,457 @@
 [
   {
+    "slug": "active-directory",
+    "sourceFile": "native-json:active-directory",
+    "title": "Active Directory : Architecture, Attaques & Durcissement — Manuel de Terrain AD Security",
+    "shortTitle": "Active Directory & Sécurité",
+    "category": "Sécurité & GRC",
+    "summary": "Architecture forêts/FSMO/NTDS.dit, LDAP/ACL/AdminSDHolder, Kerberos/NTLM, GPO, ADCS PKI (ESC1–ESC8), Entra ID hybride, BloodHound/Cypher, Modèle en Tiers ANSSI/Microsoft, Windows LAPS/gMSA, détection SOC et Forest Recovery.",
+    "accentHue": 220,
+    "totalLessons": 23,
+    "totalQuizQuestions": 300,
+    "totalChecklistItems": 32,
+    "tools": [
+      "ad-attack-auditor",
+      "ad-tiering-validator"
+    ],
+    "lessonOrder": [
+      "intro",
+      "roadmap",
+      "m01",
+      "m02",
+      "m03",
+      "m04",
+      "m05",
+      "m06",
+      "m07",
+      "m08",
+      "m09",
+      "m10",
+      "m11",
+      "m12",
+      "m13",
+      "m14",
+      "m15",
+      "m16",
+      "lab-production",
+      "projets",
+      "checklist",
+      "plan",
+      "ressources"
+    ],
+    "parts": [
+      {
+        "title": "Bienvenue",
+        "lessons": [
+          {
+            "id": "intro",
+            "title": "Pourquoi Active Directory",
+            "meta": "Introduction",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Le parcours",
+        "lessons": [
+          {
+            "id": "roadmap",
+            "title": "La roadmap en une image",
+            "meta": "Vue d'ensemble",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Partie 1 · Architecture, LDAP & Authentification",
+        "lessons": [
+          {
+            "id": "m01",
+            "title": "Forêts, Domaines, OU, FSMO & NTDS.dit",
+            "meta": "Module 01",
+            "quizCount": 20
+          },
+          {
+            "id": "m02",
+            "title": "LDAP, SID, AGDLP, ACL & AdminSDHolder",
+            "meta": "Module 02",
+            "quizCount": 20
+          },
+          {
+            "id": "m03",
+            "title": "Kerberos v5 : KDC, TGT, ST, PAC & S4U",
+            "meta": "Module 03",
+            "quizCount": 20
+          },
+          {
+            "id": "m04",
+            "title": "NTLM, SMB/LDAP Signing & Dépréciation",
+            "meta": "Module 04",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 2 · GPO, ADCS PKI & Entra ID Hybride",
+        "lessons": [
+          {
+            "id": "m05",
+            "title": "GPO, LSDOU, GPP & Durcissement",
+            "meta": "Module 05",
+            "quizCount": 20
+          },
+          {
+            "id": "m06",
+            "title": "ADCS : PKI, Templates, EKUs & PKINIT",
+            "meta": "Module 06",
+            "quizCount": 20
+          },
+          {
+            "id": "m07",
+            "title": "Entra ID Hybride, Connect, PHS/PTA/ADFS",
+            "meta": "Module 07",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 3 · Analyse des Risques & Audit Défensif AD",
+        "lessons": [
+          {
+            "id": "m08",
+            "title": "BloodHound CE, Cypher & Graphes d'Attaque",
+            "meta": "Module 08",
+            "quizCount": 20
+          },
+          {
+            "id": "m09",
+            "title": "LLMNR/NBT-NS, Relais NTLM & Coercitions RPC",
+            "meta": "Module 09",
+            "quizCount": 10
+          },
+          {
+            "id": "m10",
+            "title": "Audit Kerberos : SPN, RC4/AES & Tickets",
+            "meta": "Module 10",
+            "quizCount": 10
+          },
+          {
+            "id": "m11",
+            "title": "Délégations Kerberos (RBCD) & Gouvernance ACL",
+            "meta": "Module 11",
+            "quizCount": 10
+          },
+          {
+            "id": "m12",
+            "title": "MS-DRSR, Intégrité Tickets & Audit ADCS ESC1–8",
+            "meta": "Module 12 · Outil",
+            "quizCount": 10
+          }
+        ]
+      },
+      {
+        "title": "Partie 4 · Modèle en Tiers & Durcissement Défensif",
+        "lessons": [
+          {
+            "id": "m13",
+            "title": "Modèle en Tiers (T0/T1/T2), PAW & Bastion",
+            "meta": "Module 13 · Outil",
+            "quizCount": 20
+          },
+          {
+            "id": "m14",
+            "title": "Protected Users, Silos, LAPS & gMSA",
+            "meta": "Module 14",
+            "quizCount": 20
+          },
+          {
+            "id": "m15",
+            "title": "Durcissement ADCS, DC & Entra Connect",
+            "meta": "Module 15",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Partie 5 · Détection SOC & Reprise Forêt",
+        "lessons": [
+          {
+            "id": "m16",
+            "title": "Event IDs, PingCastle & Forest Recovery",
+            "meta": "Module 16",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Atelier Pratique Production",
+        "lessons": [
+          {
+            "id": "lab-production",
+            "title": "Lab : Audit AD/ADCS & Double Reset KRBTGT",
+            "meta": "Lab Production",
+            "quizCount": 20
+          }
+        ]
+      },
+      {
+        "title": "Aller plus loin",
+        "lessons": [
+          {
+            "id": "projets",
+            "title": "Projets portfolio",
+            "meta": "Pratique",
+            "quizCount": 0
+          },
+          {
+            "id": "checklist",
+            "title": "Checklist Ingénieur Sécurité AD",
+            "meta": "Bilan",
+            "quizCount": 0
+          },
+          {
+            "id": "plan",
+            "title": "Plan d'apprentissage 12 semaines",
+            "meta": "Planning",
+            "quizCount": 0
+          },
+          {
+            "id": "ressources",
+            "title": "Cheat Sheet Event IDs, Cypher & Références",
+            "meta": "Mémo",
+            "quizCount": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "agents-ia-mcp",
+    "sourceFile": "native-json:agents-ia-mcp",
+    "title": "Agents IA, MCP & Systèmes Agentiques en Production — Manuel d'Ingénierie Agentique",
+    "shortTitle": "Agents IA & MCP",
+    "category": "Intelligence Artificielle",
+    "summary": "Workflows vs Agents, boucles ReAct/Plan-and-Execute, Structured Outputs, protocole MCP (JSON-RPC, Tools/Resources, Streamable HTTP), design ACI, Context Engineering & Prompt Caching, mémoire multi-niveaux, Agentic RAG, Multi-Agents/A2A, Exécution Durable, Evals pass^k, OTel GenAI et FinOps.",
+    "accentHue": 272,
+    "totalLessons": 23,
+    "totalQuizQuestions": 170,
+    "totalChecklistItems": 32,
+    "tools": [
+      "agent-arch-selector",
+      "agent-finops-calc"
+    ],
+    "lessonOrder": [
+      "intro",
+      "roadmap",
+      "m01",
+      "m02",
+      "m03",
+      "m04",
+      "m05",
+      "m06",
+      "m07",
+      "m08",
+      "m09",
+      "m10",
+      "m11",
+      "m12",
+      "m13",
+      "m14",
+      "m15",
+      "m16",
+      "lab-production",
+      "projets",
+      "checklist",
+      "plan",
+      "ressources"
+    ],
+    "parts": [
+      {
+        "title": "Bienvenue",
+        "lessons": [
+          {
+            "id": "intro",
+            "title": "Pourquoi les Agents IA & MCP",
+            "meta": "Introduction",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Le parcours",
+        "lessons": [
+          {
+            "id": "roadmap",
+            "title": "La roadmap en une image",
+            "meta": "Vue d'ensemble",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Partie 1 · Fondations Agentiques & Patterns",
+        "lessons": [
+          {
+            "id": "m01",
+            "title": "Workflows vs Agents Autonomes",
+            "meta": "Module 01",
+            "quizCount": 10
+          },
+          {
+            "id": "m02",
+            "title": "ReAct, Plan-and-Execute & Reflection",
+            "meta": "Module 02",
+            "quizCount": 10
+          },
+          {
+            "id": "m03",
+            "title": "Tool Calling, JSON Schema & Idempotence",
+            "meta": "Module 03",
+            "quizCount": 10
+          }
+        ]
+      },
+      {
+        "title": "Partie 2 · Protocole MCP en Profondeur",
+        "lessons": [
+          {
+            "id": "m04",
+            "title": "Architecture MCP, JSON-RPC & Transports",
+            "meta": "Module 04",
+            "quizCount": 10
+          },
+          {
+            "id": "m05",
+            "title": "Serveur MCP Production : Tools & Resources",
+            "meta": "Module 05",
+            "quizCount": 10
+          },
+          {
+            "id": "m06",
+            "title": "Design d'Outils Agent (ACI)",
+            "meta": "Module 06",
+            "quizCount": 10
+          }
+        ]
+      },
+      {
+        "title": "Partie 3 · Context Engineering, Mémoire & RAG",
+        "lessons": [
+          {
+            "id": "m07",
+            "title": "Context Engineering, Compaction & Cache",
+            "meta": "Module 07",
+            "quizCount": 10
+          },
+          {
+            "id": "m08",
+            "title": "Mémoire Épisodique, Sémantique & Graphes",
+            "meta": "Module 08",
+            "quizCount": 10
+          },
+          {
+            "id": "m09",
+            "title": "Agentic RAG : HyDE, Rerank, Self-RAG/CRAG",
+            "meta": "Module 09",
+            "quizCount": 10
+          }
+        ]
+      },
+      {
+        "title": "Partie 4 · Multi-Agents, Durabilité & Sandboxes",
+        "lessons": [
+          {
+            "id": "m10",
+            "title": "Multi-Agents, Superviseur, Handoffs & A2A",
+            "meta": "Module 10",
+            "quizCount": 10
+          },
+          {
+            "id": "m11",
+            "title": "Exécution Durable, Checkpoints & HITL",
+            "meta": "Module 11 · Outil",
+            "quizCount": 10
+          },
+          {
+            "id": "m12",
+            "title": "Agents de Code, Computer Use & MicroVMs",
+            "meta": "Module 12",
+            "quizCount": 10
+          }
+        ]
+      },
+      {
+        "title": "Partie 5 · Evals, Observabilité, FinOps & Prod",
+        "lessons": [
+          {
+            "id": "m13",
+            "title": "Evals d'Agents : Trajectoire & pass^k",
+            "meta": "Module 13",
+            "quizCount": 10
+          },
+          {
+            "id": "m14",
+            "title": "Tracing OTel GenAI & Replay Déterministe",
+            "meta": "Module 14",
+            "quizCount": 10
+          },
+          {
+            "id": "m15",
+            "title": "Latence, Routage de Modèles & FinOps",
+            "meta": "Module 15 · Outil",
+            "quizCount": 10
+          },
+          {
+            "id": "m16",
+            "title": "Production, Fallbacks, Canary & Kill Switch",
+            "meta": "Module 16",
+            "quizCount": 10
+          }
+        ]
+      },
+      {
+        "title": "Atelier Pratique Production",
+        "lessons": [
+          {
+            "id": "lab-production",
+            "title": "Lab : Agent Ops + Serveur MCP & 3 Pannes",
+            "meta": "Lab Production",
+            "quizCount": 10
+          }
+        ]
+      },
+      {
+        "title": "Aller plus loin",
+        "lessons": [
+          {
+            "id": "projets",
+            "title": "Projets portfolio",
+            "meta": "Pratique",
+            "quizCount": 0
+          },
+          {
+            "id": "checklist",
+            "title": "Checklist Ingénieur Systèmes Agentiques",
+            "meta": "Bilan",
+            "quizCount": 0
+          },
+          {
+            "id": "plan",
+            "title": "Plan d'apprentissage 12 semaines",
+            "meta": "Planning",
+            "quizCount": 0
+          },
+          {
+            "id": "ressources",
+            "title": "Cheat Sheet MCP, Context & Evals",
+            "meta": "Mémo",
+            "quizCount": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "ai-engineer",
     "sourceFile": "Cours_AI_Engineer.html",
     "title": "Devenir AI Engineer — Cours interactif",
@@ -2106,6 +2558,232 @@
             "id": "ressources",
             "title": "Calculateurs (Cluster & HPA) & Cheat Sheet CLI",
             "meta": "Boîte à Outils",
+            "quizCount": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "observabilite-sre",
+    "sourceFile": "native-json:observabilite-sre",
+    "title": "Observabilité, SRE & Fiabilité en Production — Manuel d'Ingénierie SRE",
+    "shortTitle": "Observabilité & SRE",
+    "category": "Cloud & DevOps",
+    "summary": "Philosophie SRE, SLI/SLO/Error Budgets, OpenTelemetry & Collector (Tail Sampling), Prometheus/PromQL, Mimir/Thanos, Loki/LogQL, Tempo, profilage continu eBPF, alerting Multi-Window Burn Rate, Chaos Engineering, post-mortems blameless et FinOps.",
+    "accentHue": 28,
+    "totalLessons": 23,
+    "totalQuizQuestions": 170,
+    "totalChecklistItems": 32,
+    "tools": [
+      "sre-alert-mwmbr-sim",
+      "sre-slo-budget-calc"
+    ],
+    "lessonOrder": [
+      "intro",
+      "roadmap",
+      "m01",
+      "m02",
+      "m03",
+      "m04",
+      "m05",
+      "m06",
+      "m07",
+      "m08",
+      "m09",
+      "m10",
+      "m11",
+      "m12",
+      "m13",
+      "m14",
+      "m15",
+      "m16",
+      "lab-production",
+      "projets",
+      "checklist",
+      "plan",
+      "ressources"
+    ],
+    "parts": [
+      {
+        "title": "Bienvenue",
+        "lessons": [
+          {
+            "id": "intro",
+            "title": "Pourquoi l'Observabilité & le SRE",
+            "meta": "Introduction",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Le parcours",
+        "lessons": [
+          {
+            "id": "roadmap",
+            "title": "La roadmap en une image",
+            "meta": "Vue d'ensemble",
+            "quizCount": 0
+          }
+        ]
+      },
+      {
+        "title": "Partie 1 · Fondations SRE, SLI, SLO & Error Budgets",
+        "lessons": [
+          {
+            "id": "m01",
+            "title": "Philosophie SRE, Toil & Fiabilité",
+            "meta": "Module 01",
+            "quizCount": 10
+          },
+          {
+            "id": "m02",
+            "title": "SLI, SLO, SLA & Error Budgets",
+            "meta": "Module 02 · Outil",
+            "quizCount": 10
+          },
+          {
+            "id": "m03",
+            "title": "Métriques, Logs, Traces & Profilage",
+            "meta": "Module 03",
+            "quizCount": 10
+          }
+        ]
+      },
+      {
+        "title": "Partie 2 · OpenTelemetry & Instrumentation",
+        "lessons": [
+          {
+            "id": "m04",
+            "title": "OpenTelemetry SDK, W3C Trace & OTLP",
+            "meta": "Module 04",
+            "quizCount": 10
+          },
+          {
+            "id": "m05",
+            "title": "OTel Collector, Tail Sampling & Sizing",
+            "meta": "Module 05",
+            "quizCount": 10
+          }
+        ]
+      },
+      {
+        "title": "Partie 3 · Métriques, Logs, Traces & Alerting",
+        "lessons": [
+          {
+            "id": "m06",
+            "title": "Prometheus, TSDB, Histograms & Cardinalité",
+            "meta": "Module 06",
+            "quizCount": 10
+          },
+          {
+            "id": "m07",
+            "title": "PromQL, RED / USE & Golden Signals",
+            "meta": "Module 07",
+            "quizCount": 10
+          },
+          {
+            "id": "m08",
+            "title": "Scale : Mimir, Thanos & VictoriaMetrics",
+            "meta": "Module 08",
+            "quizCount": 10
+          },
+          {
+            "id": "m09",
+            "title": "Logs Structurés, Loki (LogQL) & Corrélation",
+            "meta": "Module 09",
+            "quizCount": 10
+          },
+          {
+            "id": "m10",
+            "title": "Tracing Tempo/Jaeger & Profilage eBPF",
+            "meta": "Module 10",
+            "quizCount": 10
+          },
+          {
+            "id": "m11",
+            "title": "Grafana & Alerting Multi-Window Burn Rate",
+            "meta": "Module 11 · Outil",
+            "quizCount": 10
+          }
+        ]
+      },
+      {
+        "title": "Partie 4 · Résilience, Charge & Chaos Engineering",
+        "lessons": [
+          {
+            "id": "m12",
+            "title": "Timeouts, Backoff+Jitter, Circuit Breakers",
+            "meta": "Module 12",
+            "quizCount": 10
+          },
+          {
+            "id": "m13",
+            "title": "Capacity Planning, k6 & Canary Rollouts",
+            "meta": "Module 13",
+            "quizCount": 10
+          },
+          {
+            "id": "m14",
+            "title": "Chaos Engineering, GameDays & Injection",
+            "meta": "Module 14",
+            "quizCount": 10
+          }
+        ]
+      },
+      {
+        "title": "Partie 5 · Incidents, Post-Mortems & FinOps",
+        "lessons": [
+          {
+            "id": "m15",
+            "title": "Gestion d'Incident, Astreinte & Post-Mortems",
+            "meta": "Module 15",
+            "quizCount": 10
+          },
+          {
+            "id": "m16",
+            "title": "FinOps Observabilité & Gouvernance SLO",
+            "meta": "Module 16",
+            "quizCount": 10
+          }
+        ]
+      },
+      {
+        "title": "Atelier Pratique Production",
+        "lessons": [
+          {
+            "id": "lab-production",
+            "title": "Lab : Stack OTel/Grafana & 3 Incidents",
+            "meta": "Lab Production",
+            "quizCount": 10
+          }
+        ]
+      },
+      {
+        "title": "Aller plus loin",
+        "lessons": [
+          {
+            "id": "projets",
+            "title": "Projets portfolio",
+            "meta": "Pratique",
+            "quizCount": 0
+          },
+          {
+            "id": "checklist",
+            "title": "Checklist Ingénieur SRE & Observabilité",
+            "meta": "Bilan",
+            "quizCount": 0
+          },
+          {
+            "id": "plan",
+            "title": "Plan d'apprentissage 12 semaines",
+            "meta": "Planning",
+            "quizCount": 0
+          },
+          {
+            "id": "ressources",
+            "title": "Cheat Sheet PromQL, LogQL, OTel & Livres",
+            "meta": "Mémo",
             "quizCount": 0
           }
         ]

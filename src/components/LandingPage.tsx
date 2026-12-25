@@ -28,25 +28,25 @@ const DISCIPLINES = [
   {
     icon: ShieldCheck,
     name: "Sécurité & GRC",
-    courses: "AI Security & Red Teaming · AppSec & DevSecOps · CVE, CWE, CVSS & EPSS · Ethical Hacking · GRC, ISO 2700x & EBIOS · SOC & Blue Teaming",
+    courses: "Active Directory & Sécurité · AI Security & Red Teaming · AppSec & DevSecOps · CVE, CWE, CVSS & EPSS · Ethical Hacking · GRC, ISO 2700x & EBIOS · SOC & Blue Teaming",
     details:
-      "Sécurité de l'IA & Red Teaming LLM (OWASP LLM/Agentic, MITRE ATLAS, MCP, EU AI Act), AppSec/DevSecOps, vulnérabilités (CVE/CVSS v4.0/EPSS/SSVC), pentest & AD, détection SIEM/Sigma, SOC, forensique, ISO 27001, EBIOS RM, NIS2 et DORA.",
+      "Active Directory (Kerberos, ADCS ESC1–ESC8, BloodHound, Modèle en Tiers), Sécurité IA & Red Teaming LLM, AppSec/DevSecOps, vulnérabilités (CVE/CVSS v4.0/EPSS/SSVC), pentest, SOC/SIEM, ISO 27001, EBIOS RM, NIS2 et DORA.",
     image: "/images/courses/soc-blue-team.jpg",
   },
   {
     icon: Cpu,
     name: "Intelligence Artificielle",
-    courses: "AI Engineer",
+    courses: "Agents IA & MCP · AI Engineer",
     details:
-      "Du socle mathématique et Machine Learning classique aux réseaux profonds, Transformers, LLM, architectures RAG, agents et mise en production MLOps.",
+      "Du socle mathématique, ML classique, Deep Learning et LLM jusqu'aux systèmes agentiques en production : protocole MCP, Context Engineering, mémoire, Agentic RAG, exécution durable, Evals pass^k et FinOps.",
     image: "/images/courses/ai-engineer.jpg",
   },
   {
     icon: Layers,
     name: "Cloud & DevOps",
-    courses: "Kubernetes · Réseaux & TCP/IP · Systèmes & Commandes Linux · Terraform & OpenTofu",
+    courses: "Kubernetes · Observabilité & SRE · Réseaux & TCP/IP · Systèmes & Commandes Linux · Terraform & OpenTofu",
     details:
-      "Réseaux TCP/IP, routage OSPF/BGP/RPKI, DNSSEC, TLS 1.3, QUIC & eBPF/XDP, architecture OS & noyau Linux, Bash, systemd, nftables, clusters Kubernetes CKS, GitOps ArgoCD, Terraform IaC et FinOps multi-cloud.",
+      "Observabilité & SRE (SLI/SLO, Error Budgets, OpenTelemetry, Prometheus/PromQL, Loki, Tempo, Chaos Engineering), Réseaux TCP/IP/BGP/TLS 1.3, Linux, Kubernetes CKS, GitOps ArgoCD et Terraform IaC.",
     image: "/images/courses/kubernetes.jpg",
   },
   {
